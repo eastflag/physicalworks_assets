@@ -37,5 +37,8 @@
    "note": "물 주기 위치 — 오른손"
   }
  ],
- "vision_prompt": "flower pot ."
+ "vision_prompt": "flower pot .",
+ "molmo_points": {
+  "grasp": "the flower pot"
+ }
 }

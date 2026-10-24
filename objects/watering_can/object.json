@@ -38,5 +38,9 @@
    "note": "손잡이 — 오른손"
   }
  ],
- "vision_prompt": "watering can ."
+ "vision_prompt": "watering can .",
+ "molmo_points": {
+  "grasp": "the handle of the watering can",
+  "spout": "the spout tip of the watering can"
+ }
 }
