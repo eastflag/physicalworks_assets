@@ -6,6 +6,7 @@ PhysicalWorks 도구들(Teleop Task Studio · chomp_ik · Isaac Lab)이 **같이
 physicalworks_assets/            ← 저장소 루트 = 파이썬 패키지 (__init__.py)
   robots/<robot>.json            로봇 색인 (EE 구성별 URDF 참조·부위·EE 프레임·손 모델 위치)
   robots/dexmate/                Dexmate 것 = 파이썬 패키지 dexmate_urdf (humanoid/<모델>, hands/<손>). 결합 변형 URDF 도 humanoid/vega_1p 에
+                                 robots/{humanoid,hands} 는 ../ 로 가는 심링크 — 원본 패키지 경로(dexmate_urdf/robots/humanoid/…)를 그대로 쓰는 코드 호환용
   robots/dexmate/usd/vega_1p/    Isaac USD (no·2f85_gripper·hook·mitten·xhand) — wheel 제외, 경로 참조만
   robots/robotera/hands/         XHand (xhand_2_25)
   robots/robotiq/hands/          Robotiq 2F-85 (단독 URDF·메시·USD)
