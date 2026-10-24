@@ -11,6 +11,7 @@ physicalworks_assets/            ← 저장소 루트 = 파이썬 패키지 (__i
   robots/robotera/hands/         XHand (xhand_2_25)
   robots/robotiq/hands/          Robotiq 2F-85 (단독 URDF·메시·USD)
   robots/lab/hands/              우리가 만든 것: mitten · hook · Robotiq 마운트 어댑터
+  robots/lg/cloid/               LG CLOiD 몸체 URDF·메시 (cloid_description 사본, package:// → 상대경로)
   objects/<id>/object.json       물체: 형상·파지점·비전 프롬프트 (+ mesh)
   scenes/<name>/scene.json       씬: 물체 배치 + 테이블 등 고정물
   isaac/<robot>/                 Isaac Sim/Lab USD 스테이지

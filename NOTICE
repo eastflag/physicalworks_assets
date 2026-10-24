@@ -31,3 +31,7 @@ meshes it embeds (Dexmate Apache-2.0 for the base robot; Robotiq/XHand as unveri
 
 Lab-authored hands (robots/lab/hands: mitten, hook, robotiq_2f85_gripper_adapter)
 Copyright 2026 LG CNS PhysicalWorks team. MIT (LICENSE).
+
+LG CLOiD description (robots/lg/cloid)
+Source: glab physicalai_tech_scrum/cloid_manipulation src/cloid_description (LG internal). URDF package:// references rewritten to relative paths.
+License: LG internal — follow that repository's terms.
