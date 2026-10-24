@@ -1,0 +1,65 @@
+{
+ "label": "물뿌리개 → 화분에 물 주기",
+ "robots": [
+  "vega",
+  "cloid"
+ ],
+ "objects": [
+  {
+   "id": "table",
+   "label": "테이블",
+   "shape": "box",
+   "size": [
+    0.8,
+    1.2,
+    0.02
+   ],
+   "pose": {
+    "xyz": [
+     0.6,
+     0.0,
+     0.74
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#8a6d4b",
+   "fixed": true
+  },
+  {
+   "id": "can",
+   "object": "watering_can",
+   "pose": {
+    "xyz": [
+     0.55,
+     0.25,
+     0.75
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "pot",
+   "object": "flower_pot",
+   "pose": {
+    "xyz": [
+     0.55,
+     -0.25,
+     0.75
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1771 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="vega_1p_xhand">
+  <link name="base">
+    <inertial>
+      <origin xyz="0.01375 0.00093 0.11383" rpy="0 0 0"/>
+      <mass value="88.43486786"/>
+      <inertia ixx="0.99883387" ixy="-0.00196869" ixz="0.08174323" iyy="1.07148622" iyz="0.00225882" izz="1.80103986"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="B_base_cam">
+    <inertial>
+      <origin xyz="-0.00857 0 -0.001" rpy="0 0 0"/>
+      <mass value="0.00309"/>
+      <inertia ixx="0.00000017" ixy="0" ixz="0" iyy="0.00000009" iyz="0" izz="0.00000012"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 1.57079633 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_2.obj"/>
+      </geometry>
+    </visual>
+    <visual name="sphere">
+      <origin xyz="0 0 0" rpy="0 1.57079633 0"/>
+      <geometry>
+        <sphere radius="0.01"/>
+      </geometry>
+    </visual>
+    <collision name="sphere">
+      <origin xyz="0 0 0" rpy="0 1.57079633 0"/>
+      <geometry>
+        <sphere radius="0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="B_wheel_l1">
+    <inertial>
+      <origin xyz="-0.00642 0.00016 -0.01986" rpy="0 0 0"/>
+      <mass value="0.2"/>
+      <inertia ixx="0.00011703" ixy="-0.00000035" ixz="0.00002272" iyy="0.00010957" iyz="0.00000026" izz="0.00013041"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 3.14159265"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_3.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 3.14159265"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_4.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="F_base_cam">
+    <inertial>
+      <origin xyz="-0.00857 0 -0.001" rpy="0 0 0"/>
+      <mass value="0.00309"/>
+      <inertia ixx="0.00000017" ixy="0" ixz="0" iyy="0.00000009" iyz="0" izz="0.00000012"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_2.obj"/>
+      </geometry>
+    </visual>
+    <visual name="sphere">
+      <geometry>
+        <sphere radius="0.01"/>
+      </geometry>
+    </visual>
+    <collision name="sphere">
+      <geometry>
+        <sphere radius="0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_base_cam">
+    <inertial>
+      <origin xyz="-0.00857 0 -0.001" rpy="0 0 0"/>
+      <mass value="0.00309"/>
+      <inertia ixx="0.00000017" ixy="0" ixz="0" iyy="0.00000009" iyz="0" izz="0.00000012"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 -0.00000012"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_2.obj"/>
+      </geometry>
+    </visual>
+    <visual name="sphere">
+      <origin xyz="0 0 0" rpy="0 0 -0.00000012"/>
+      <geometry>
+        <sphere radius="0.01"/>
+      </geometry>
+    </visual>
+    <collision name="sphere">
+      <origin xyz="0 0 0" rpy="0 0 -0.00000012"/>
+      <geometry>
+        <sphere radius="0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_wheel_l1">
+    <inertial>
+      <origin xyz="-0.00007458 -0.03713 -0.03504" rpy="0 0 0"/>
+      <mass value="0.35800001"/>
+      <inertia ixx="0.000664" ixy="-0.00000035" ixz="0.00000139" iyy="0.0005757" iyz="0.0002181" izz="0.0003543"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 3.14159265"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_5.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 3.14159265"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_6.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_base_cam">
+    <inertial>
+      <origin xyz="-0.00857 0 -0.001" rpy="0 0 0"/>
+      <mass value="0.00309"/>
+      <inertia ixx="0.00000017" ixy="0" ixz="0" iyy="0.00000009" iyz="0" izz="0.00000012"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 0.00000012"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_2.obj"/>
+      </geometry>
+    </visual>
+    <visual name="sphere">
+      <origin xyz="0 0 0" rpy="0 0 0.00000012"/>
+      <geometry>
+        <sphere radius="0.01"/>
+      </geometry>
+    </visual>
+    <collision name="sphere">
+      <origin xyz="0 0 0" rpy="0 0 0.00000012"/>
+      <geometry>
+        <sphere radius="0.01"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="R_wheel_l1">
+    <inertial>
+      <origin xyz="0.00007458 0.03713 -0.03504" rpy="0 0 0"/>
+      <mass value="0.35800001"/>
+      <inertia ixx="0.000664" ixy="-0.00000035" ixz="-0.00000139" iyy="0.0005757" iyz="-0.0002181" izz="0.0003543"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 -0.00000254"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_5.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 3.14159265"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_6.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="back_lidar">
+    <inertial>
+      <origin xyz="-0.00548 0.00003477 -0.00608" rpy="0 0 0"/>
+      <mass value="0.00423"/>
+      <inertia ixx="0.00020757" ixy="0.00000014" ixz="0.00001358" iyy="0.00011587" iyz="-0.00000054" izz="0.00014482"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_7.obj"/>
+      </geometry>
+    </visual>
+    <visual name="sphere">
+      <geometry>
+        <sphere radius="0.03"/>
+      </geometry>
+    </visual>
+    <collision name="sphere">
+      <geometry>
+        <sphere radius="0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="front_lidar">
+    <inertial>
+      <origin xyz="-0.00019 0.000001 -0.010489" rpy="0 0 0"/>
+      <mass value="0.15099999"/>
+      <inertia ixx="0.00007042" ixy="0" ixz="-0.00000056" iyy="0.00007105" iyz="0" izz="0.00006253"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="-0.00000002 0.00000003 -0.00000007"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_8.obj"/>
+      </geometry>
+    </visual>
+    <visual name="sphere">
+      <origin xyz="0 0 0" rpy="-0.00000002 0.00000003 -0.00000007"/>
+      <geometry>
+        <sphere radius="0.03"/>
+      </geometry>
+    </visual>
+    <collision name="sphere">
+      <origin xyz="0 0 0" rpy="-0.00000002 0.00000003 -0.00000007"/>
+      <geometry>
+        <sphere radius="0.03"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="torso_l1">
+    <inertial>
+      <origin xyz="0.17712 -0.06463 0.03987" rpy="0 0 0"/>
+      <mass value="8.83234024"/>
+      <inertia ixx="0.03290976" ixy="-0.00116604" ixz="0.03387554" iyy="0.22171503" iyz="0.00065901" izz="0.20771522"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0.08 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_9.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0.08 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_10.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="B_wheel_l2">
+    <inertial>
+      <origin xyz="-0.00068 -0.01498 0" rpy="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="0.0001345" ixy="-0.00000418" ixz="0" iyy="0.0002201" iyz="0" izz="0.0001343"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 -1.52561094"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_11.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 0" rpy="0 0 -1.52561094"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_12.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_wheel_l2">
+    <inertial>
+      <origin xyz="0 0.03937 0" rpy="0 0 0"/>
+      <mass value="3.70000005"/>
+      <inertia ixx="0.00676" ixy="0" ixz="0" iyy="0.01139" iyz="0" izz="0.00676"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_13.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_14.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_wheel_l2">
+    <inertial>
+      <origin xyz="0 -0.03937 0" rpy="0 0 0"/>
+      <mass value="3.70000005"/>
+      <inertia ixx="0.00676" ixy="0" ixz="0" iyy="0.01139" iyz="0" izz="0.00676"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 -0 0" rpy="0 0 3.14159012"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_13.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 -0 0" rpy="0 0 3.14159012"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_14.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="torso_l2">
+    <inertial>
+      <origin xyz="-0.19819 -0.02173 0.04732" rpy="0 0 0"/>
+      <mass value="14.5892601"/>
+      <inertia ixx="0.05537979" ixy="0.000725" ixz="-0.07372167" iyy="0.42465091" iyz="0.00010408" izz="0.39282939"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0.02 -0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_15.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0.02 -0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_16.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="torso_l3">
+    <inertial>
+      <origin xyz="-0.05623 -0.08424 0.25674999" rpy="0 0 0"/>
+      <mass value="5.32885981"/>
+      <inertia ixx="0.11101411" ixy="-0.00173212" ixz="-0.0143103" iyy="0.10527698" iyz="-0.01235435" izz="0.02732892"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0.0775 0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_17.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0.0775 0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_18.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_arm_l1">
+    <inertial>
+      <origin xyz="0.0285 0.05287 0.00576" rpy="0 0 0"/>
+      <mass value="1.41350996"/>
+      <inertia ixx="0.00168046" ixy="0.00031499" ixz="0.00004413" iyy="0.0018428" iyz="-0.00002798" izz="0.00212674"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0.00000001 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_19.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0.00000001 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_20.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_arm_l1">
+    <inertial>
+      <origin xyz="0.02833 -0.05 0.0054" rpy="0 0 0"/>
+      <mass value="1.42401004"/>
+      <inertia ixx="0.00159075" ixy="-0.00028288" ixz="0.00002454" iyy="0.00165564" iyz="0.00000728" izz="0.00202361"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0.00000001 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_21.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0.00000001 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_22.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="head_l1">
+    <inertial>
+      <origin xyz="0.00001301 0.07221 -0.02629" rpy="0 0 0"/>
+      <mass value="0.43779999"/>
+      <inertia ixx="0.00043" ixy="-0.00000002" ixz="-0.00000007" iyy="0.00025" iyz="0.00000099" izz="0.00051"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_23.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_24.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_arm_l2">
+    <inertial>
+      <origin xyz="0.08194 -0.00000145 -0.04058" rpy="0 0 0"/>
+      <mass value="1.40594006"/>
+      <inertia ixx="0.00168" ixy="-0.00000026" ixz="-0.00041" iyy="0.00441" iyz="-0.00000023" izz="0.00412"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="-0.00000001 0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_25.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="-0.00000001 0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_26.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_arm_l2">
+    <inertial>
+      <origin xyz="0.08749 -0.00000135 -0.04135" rpy="0 0 0"/>
+      <mass value="1.40594995"/>
+      <inertia ixx="0.00168" ixy="-0.00000026" ixz="-0.00041" iyy="0.00441" iyz="-0.00000023" izz="0.00412"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="-0.00000001 -0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_25.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="-0.00000001 -0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_26.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="head_l2">
+    <inertial>
+      <origin xyz="0.00003533 0.01618 0.03389" rpy="0 0 0"/>
+      <mass value="0.60772002"/>
+      <inertia ixx="0.00052" ixy="0.00000011" ixz="0" iyy="0.00039" iyz="0.0001" izz="0.0005"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_27.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_28.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_arm_l3">
+    <inertial>
+      <origin xyz="0.07978 0.00403 0.0398" rpy="0 0 0"/>
+      <mass value="1.16094005"/>
+      <inertia ixx="0.00170028" ixy="0.00006039" ixz="0.00104449" iyy="0.00337543" iyz="-0.00003213" izz="0.00256429"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_29.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_30.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_arm_l3">
+    <inertial>
+      <origin xyz="0.08127 0.00414 0.04053" rpy="0 0 0"/>
+      <mass value="1.16079998"/>
+      <inertia ixx="0.00170039" ixy="0.00002212" ixz="0.00104616" iyy="0.00337746" iyz="-0.00000191" izz="0.00256215"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_29.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_30.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="head_l3">
+    <inertial>
+      <origin xyz="0.00816 -0.00315 0.03745" rpy="0 0 0"/>
+      <mass value="0.63278002"/>
+      <inertia ixx="0.00083001" ixy="0.00000072" ixz="0.00000968" iyy="0.00034" iyz="0.0000094" izz="0.00077999"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 -0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_31.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 -0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_32.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_arm_l4">
+    <inertial>
+      <origin xyz="0.09219 -0.03791 -0.02953" rpy="0 0 0"/>
+      <mass value="0.93203998"/>
+      <inertia ixx="0.0010125" ixy="-0.00014296" ixz="-0.00046754" iyy="0.00306823" iyz="0.00002567" izz="0.00271927"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_33.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_34.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_arm_l4">
+    <inertial>
+      <origin xyz="0.07728 -0.03736 -0.02906" rpy="0 0 0"/>
+      <mass value="0.93203998"/>
+      <inertia ixx="0.0010125" ixy="-0.00014296" ixz="-0.00046754" iyy="0.00306823" iyz="0.00002567" izz="0.00271927"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_33.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_34.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_arm_l5">
+    <inertial>
+      <origin xyz="0.06497 -0.00266 0.000012" rpy="0 0 0"/>
+      <mass value="0.64582002"/>
+      <inertia ixx="0.00034" ixy="-0.00000536" ixz="0.00000017" iyy="0.00056" iyz="-0.00000004" izz="0.00052"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="-0.00000001 -0 -0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_35.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="-0.00000001 -0 -0.00000002" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_36.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_arm_l5">
+    <inertial>
+      <origin xyz="0.06457 0.0025 -0.00001304" rpy="0 0 0"/>
+      <mass value="0.64582002"/>
+      <inertia ixx="0.00034" ixy="0.00000539" ixz="-0.00000018" iyy="0.00056" iyz="-0.00000003" izz="0.00052"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="-0.00000001 -0 -0.00000002" rpy="3.14159012 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_35.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="-0.00000001 -0 -0.00000002" rpy="3.14159012 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_36.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_arm_l6">
+    <inertial>
+      <origin xyz="0.05526 -0.02615 -0.00267" rpy="0 0 0"/>
+      <mass value="0.55419999"/>
+      <inertia ixx="0.00029001" ixy="-0.0000489" ixz="-0.00000249" iyy="0.00042002" iyz="-0.00000045" izz="0.00037998"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_37.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_38.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_arm_l6">
+    <inertial>
+      <origin xyz="0.05525 0.02614 -0.00267" rpy="0 0 0"/>
+      <mass value="0.55372"/>
+      <inertia ixx="0.00029001" ixy="0.00004906" ixz="-0.00000258" iyy="0.00042002" iyz="0.00000046" izz="0.00037997"/>
+    </inertial>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_39.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_40.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_arm_l7">
+    <inertial>
+      <origin xyz="0.032 0.00005484 -0.01786" rpy="0 0 0"/>
+      <mass value="0.35802001"/>
+      <inertia ixx="0.0002" ixy="-0.00000003" ixz="-0.00008059" iyy="0.00031" iyz="0.00000001" izz="0.00034"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 -0 -0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_41.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 -0 -0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_42.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_arm_l7">
+    <inertial>
+      <origin xyz="0.03048 0.00005117 -0.01709" rpy="0 0 0"/>
+      <mass value="0.35802001"/>
+      <inertia ixx="0.0002" ixy="-0.00000003" ixz="-0.00008059" iyy="0.00031" iyz="0.00000001" izz="0.00034"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 -0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_41.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 -0.00000001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_42.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="L_arm_l8">
+    <inertial>
+      <origin xyz="-0.01782 -0.00021 0.00027" rpy="0 0 0"/>
+      <mass value="0.20063999"/>
+      <inertia ixx="0.00009246" ixy="-0.00000019" ixz="-0.0000003" iyy="0.00005728" iyz="-0.00000021" izz="0.00005676"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 -0.00000001" rpy="0 -1.57079007 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_43.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 -0.00000001" rpy="0 -1.57079007 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_44.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="R_arm_l8">
+    <inertial>
+      <origin xyz="-0.01782 0.00000103 0.00027" rpy="0 0 0"/>
+      <mass value="0.20063999"/>
+      <inertia ixx="0.00009246" ixy="-0.00000004" ixz="-0.00000035" iyy="0.00005728" iyz="-0.00000022" izz="0.00005676"/>
+    </inertial>
+    <visual name="mesh">
+      <origin xyz="0 0 -0.00000001" rpy="0 -1.57079007 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_43.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh">
+      <origin xyz="0 0 -0.00000001" rpy="0 -1.57079007 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_44.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="left_hand_base_link">
+    <inertial>
+      <origin xyz="-0.00864938 -0.00326691 -0.05555696" rpy="0 0 0"/>
+      <mass value="0.52994436"/>
+      <inertia ixx="0.000419" ixy="-0.00000368" ixz="0.00001416" iyy="0.00061058" iyz="0.00000188" izz="0.00034416"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0.00000002 0 -0" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0.00000002 0 -0.065" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_1.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0.00000002 0 -0" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0.00000002 0 -0.065" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_1.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_base_link">
+    <inertial>
+      <origin xyz="-0.00864974 0.00326566 -0.05555533" rpy="0 0 0"/>
+      <mass value="0.52999347"/>
+      <inertia ixx="0.00041901" ixy="0.00000369" ixz="0.00001418" iyy="0.00061063" iyz="-0.00000189" izz="0.00034421"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0.00000002 -0 -0" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_1.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0.00000002 -0 -0.065" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_2.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0.00000002 -0 -0" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_1.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0.00000002 -0 -0.065" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_2.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_index_bend_link">
+    <inertial>
+      <origin xyz="-0.00001365 -0.00029687 0.00896969" rpy="0 0 0"/>
+      <mass value="0.06783584"/>
+      <inertia ixx="0.00001246" ixy="0.00000001" ixz="0.00000002" iyy="0.00001162" iyz="-0.00000117" izz="0.00000411"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_2.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="left_hand_mid_link1">
+    <inertial>
+      <origin xyz="-0.00001331 0.00117935 -0.03146676" rpy="0 0 0"/>
+      <mass value="0.0630023"/>
+      <inertia ixx="0.00001275" ixy="-0.00000001" ixz="0.00000006" iyy="0.00001132" iyz="0.00000007" izz="0.00000397"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_pinky_link1">
+    <inertial>
+      <origin xyz="-0.00001331 0.00117935 -0.03146676" rpy="0 0 0"/>
+      <mass value="0.0630023"/>
+      <inertia ixx="0.00001275" ixy="-0.00000001" ixz="0.00000006" iyy="0.00001132" iyz="0.00000007" izz="0.00000397"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_ring_link1">
+    <inertial>
+      <origin xyz="-0.00001331 0.00117935 -0.03146676" rpy="0 0 0"/>
+      <mass value="0.0630023"/>
+      <inertia ixx="0.00001275" ixy="-0.00000001" ixz="0.00000006" iyy="0.00001132" iyz="0.00000007" izz="0.00000397"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_thumb_bend_link">
+    <inertial>
+      <origin xyz="0.01469512 0.00101706 0.00073132" rpy="0 0 0"/>
+      <mass value="0.00988789"/>
+      <inertia ixx="0.00000036" ixy="0.00000001" ixz="0.00000002" iyy="0.00000023" iyz="0.00000001" izz="0.00000021"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 0" rpy="0 0 3.14159265"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_4.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="right_hand_index_bend_link">
+    <inertial>
+      <origin xyz="0.00001365 0.00029687 0.00896969" rpy="0 0 0"/>
+      <mass value="0.06783584"/>
+      <inertia ixx="0.00001246" ixy="0.00000001" ixz="-0.00000002" iyy="0.00001162" iyz="0.00000117" izz="0.00000411"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_5.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="right_hand_mid_link1">
+    <inertial>
+      <origin xyz="0.00001331 -0.00117935 -0.03146676" rpy="0 0 0"/>
+      <mass value="0.0630023"/>
+      <inertia ixx="0.00001275" ixy="-0.00000001" ixz="-0.00000006" iyy="0.00001132" iyz="-0.00000007" izz="0.00000397"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_pinky_link1">
+    <inertial>
+      <origin xyz="0.00001331 -0.00117935 -0.03146676" rpy="0 0 0"/>
+      <mass value="0.0630023"/>
+      <inertia ixx="0.00001275" ixy="-0.00000001" ixz="-0.00000006" iyy="0.00001132" iyz="-0.00000007" izz="0.00000397"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_ring_link1">
+    <inertial>
+      <origin xyz="0.00001331 -0.00117936 -0.03146676" rpy="0 0 0"/>
+      <mass value="0.0630023"/>
+      <inertia ixx="0.00001275" ixy="-0.00000001" ixz="-0.00000006" iyy="0.00001132" iyz="-0.00000007" izz="0.00000397"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_thumb_bend_link">
+    <inertial>
+      <origin xyz="0.01472803 -0.0009463 0.00009994" rpy="0 0 0"/>
+      <mass value="0.00988485"/>
+      <inertia ixx="0.00000034" ixy="-0" ixz="0.00000002" iyy="0.00000022" iyz="-0" izz="0.00000021"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_7.obj"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="left_hand_index_rota_link1">
+    <inertial>
+      <origin xyz="-0.00001331 0.00117935 -0.03146676" rpy="0 0 0"/>
+      <mass value="0.0630023"/>
+      <inertia ixx="0.00001275" ixy="-0.00000001" ixz="0.00000006" iyy="0.00001132" iyz="0.00000007" izz="0.00000397"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_mid_link2">
+    <inertial>
+      <origin xyz="0.00010598 0.00055235 -0.02695341" rpy="0 0 0"/>
+      <mass value="0.01797834"/>
+      <inertia ixx="0.00000157" ixy="-0" ixz="0.00000002" iyy="0.00000141" iyz="0.00000001" izz="0.00000093"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0 0 0.04250001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_3.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 0 0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0 0 0.04250001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_3.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_pinky_link2">
+    <inertial>
+      <origin xyz="0.00010598 0.00055235 -0.02695341" rpy="0 0 0"/>
+      <mass value="0.01797834"/>
+      <inertia ixx="0.00000157" ixy="-0" ixz="0.00000002" iyy="0.00000141" iyz="0.00000001" izz="0.00000093"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 -0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0 0 0.04249999" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_4.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 0 -0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0 0 0.04249999" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_4.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_ring_link2">
+    <inertial>
+      <origin xyz="0.00010598 0.00055235 -0.02695341" rpy="0 0 0"/>
+      <mass value="0.01797834"/>
+      <inertia ixx="0.00000157" ixy="-0" ixz="0.00000002" iyy="0.00000141" iyz="0.00000001" izz="0.00000093"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0 0 0.0425" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_4.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0 0 0.0425" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_4.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_thumb_rota_link1">
+    <inertial>
+      <origin xyz="0.02879096 -0.00024292 0.00247392" rpy="0 0 0"/>
+      <mass value="0.15315503"/>
+      <inertia ixx="0.00002785" ixy="-0.00000061" ixz="0.0000004" iyy="0.00002825" iyz="0.00000014" izz="0.00003526"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 -0 0" rpy="0.00000049 -0.00000001 0.00000008"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_9.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 -0 0" rpy="0.00000049 -0.00000001 0.00000008"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_9.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_index_rota_link1">
+    <inertial>
+      <origin xyz="0.00001331 -0.00117935 -0.03146676" rpy="0 0 0"/>
+      <mass value="0.0630023"/>
+      <inertia ixx="0.00001275" ixy="-0.00000001" ixz="-0.00000006" iyy="0.00001132" iyz="-0.00000007" izz="0.00000397"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_mid_link2">
+    <inertial>
+      <origin xyz="-0.00010598 -0.00055235 -0.02695341" rpy="0 0 0"/>
+      <mass value="0.01797834"/>
+      <inertia ixx="0.00000157" ixy="-0" ixz="-0.00000002" iyy="0.00000141" iyz="-0.00000001" izz="0.00000093"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0 0 -0.04250001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_5.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0 0 -0.04250001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_5.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_pinky_link2">
+    <inertial>
+      <origin xyz="-0.00010598 -0.00055235 -0.02695341" rpy="0 0 0"/>
+      <mass value="0.01797834"/>
+      <inertia ixx="0.00000157" ixy="-0" ixz="-0.00000002" iyy="0.00000141" iyz="-0.00000001" izz="0.00000093"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0 0 -0.04249999" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_6.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0 0 -0.04249999" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_6.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_ring_link2">
+    <inertial>
+      <origin xyz="-0.00010598 -0.00055235 -0.0269534" rpy="0 0 0"/>
+      <mass value="0.01797834"/>
+      <inertia ixx="0.00000157" ixy="-0" ixz="-0.00000002" iyy="0.00000141" iyz="-0.00000001" izz="0.00000093"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0 0 -0.0425" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_7.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0 0 -0.0425" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_7.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_thumb_rota_link1">
+    <inertial>
+      <origin xyz="0.02878611 0.00023686 0.00247774" rpy="0 0 0"/>
+      <mass value="0.15322715"/>
+      <inertia ixx="0.00002786" ixy="0.00000062" ixz="0.00000039" iyy="0.00002827" iyz="-0.00000015" izz="0.00003528"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 -0 -0" rpy="-0.00000013 -0 -0.00000002"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_11.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 -0 -0" rpy="-0.00000013 -0 -0.00000002"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_11.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_index_rota_link2">
+    <inertial>
+      <origin xyz="0.00010598 0.00055235 -0.02695341" rpy="0 0 0"/>
+      <mass value="0.01797834"/>
+      <inertia ixx="0.00000157" ixy="-0" ixz="0.00000002" iyy="0.00000141" iyz="0.00000001" izz="0.00000093"/>
+    </inertial>
+    <visual name="mesh_0">
+      <origin xyz="0 0 0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0 0 0.04250001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_4.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <origin xyz="0 0 0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0 0 0.04250001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_4.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_thumb_rota_link2">
+    <inertial>
+      <origin xyz="0.02464565 0.00002691 0.00357064" rpy="0 0 0"/>
+      <mass value="0.03740057"/>
+      <inertia ixx="0.00000393" ixy="0" ixz="-0.00000064" iyy="0.00000685" iyz="-0.00000001" izz="0.000008"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_12.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0.05040246 -0 -0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_8.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_12.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0.05040246 -0 -0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_8.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_index_rota_link2">
+    <inertial>
+      <origin xyz="-0.00010598 -0.00055235 -0.02695341" rpy="0 0 0"/>
+      <mass value="0.01797834"/>
+      <inertia ixx="0.00000157" ixy="-0" ixz="-0.00000002" iyy="0.00000141" iyz="-0.00000001" izz="0.00000093"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0 0 -0.04250001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_9.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0 0 -0.04250001" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_9.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_thumb_rota_link2">
+    <inertial>
+      <origin xyz="0.0246456 -0.00002892 0.00357057" rpy="0 0 0"/>
+      <mass value="0.03740086"/>
+      <inertia ixx="0.00000393" ixy="-0" ixz="-0.00000064" iyy="0.00000685" iyz="0.00000001" izz="0.000008"/>
+    </inertial>
+    <visual name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_13.obj"/>
+      </geometry>
+    </visual>
+    <visual name="mesh_1">
+      <origin xyz="0.05040246 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_10.obj"/>
+      </geometry>
+    </visual>
+    <collision name="mesh_0">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_13.obj"/>
+      </geometry>
+    </collision>
+    <collision name="mesh_1">
+      <origin xyz="0.05040246 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_1_10.obj"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="B_base_cam_mount" type="fixed">
+    <origin xyz="-0.3303 0 0.176" rpy="0 -1.57079633 -3.14158541"/>
+    <parent link="base"/>
+    <child link="B_base_cam"/>
+  </joint>
+  <joint name="B_wheel_j1" type="continuous">
+    <origin xyz="-0.26499999 0 0.044" rpy="0 0 3.14159265"/>
+    <parent link="base"/>
+    <child link="B_wheel_l1"/>
+    <axis xyz="0 0 -1"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 0.0, "max_force": 3.4028234663852886e+38, "stiffness": 0.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="F_base_cam_mount" type="fixed">
+    <origin xyz="0.3373 0 0.208" rpy="0 0 0"/>
+    <parent link="base"/>
+    <child link="F_base_cam"/>
+  </joint>
+  <joint name="L_base_cam_mount" type="fixed">
+    <origin xyz="0.02 0.26730001 0.208" rpy="0 0 1.57080002"/>
+    <parent link="base"/>
+    <child link="L_base_cam"/>
+  </joint>
+  <joint name="L_wheel_j1" type="revolute">
+    <origin xyz="0.185 0.22499999 0.133" rpy="0 0 3.14159265"/>
+    <parent link="base"/>
+    <child link="L_wheel_l1"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="100.0" lower="-2.72199964" upper="2.72199964" velocity="2.99999984"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 640.0, "max_force": 6.0, "stiffness": 800.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_base_cam_mount" type="fixed">
+    <origin xyz="0.02 -0.26730001 0.208" rpy="0 0 -1.57080002"/>
+    <parent link="base"/>
+    <child link="R_base_cam"/>
+  </joint>
+  <joint name="R_wheel_j1" type="revolute">
+    <origin xyz="0.185 -0.22499999 0.133" rpy="0 0 3.14159265"/>
+    <parent link="base"/>
+    <child link="R_wheel_l1"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="100.0" lower="-2.72199964" upper="2.72199964" velocity="2.99999984"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 640.0, "max_force": 6.0, "stiffness": 800.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="back_lidar_mount" type="fixed">
+    <origin xyz="-0.34 0 0.0985" rpy="3.14156008 0 3.14159012"/>
+    <parent link="base"/>
+    <child link="back_lidar"/>
+  </joint>
+  <joint name="front_lidar_mount" type="fixed">
+    <origin xyz="0.30599999 0 0.287" rpy="-0.69809993 0.00000002 -1.57078999"/>
+    <parent link="base"/>
+    <child link="front_lidar"/>
+  </joint>
+  <joint name="torso_j1" type="revolute">
+    <origin xyz="-0.235 0 0.248" rpy="0 0 0"/>
+    <parent link="base"/>
+    <child link="torso_l1"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="100.0" lower="0" upper="1.56999991" velocity="0.89999991"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 520.0, "max_force": 700.0, "stiffness": 5200.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="B_wheel_j2" type="continuous">
+    <origin xyz="0.03329 -0.01652 -0.058" rpy="0 0 -1.61598171"/>
+    <parent link="B_wheel_l1"/>
+    <child link="B_wheel_l2"/>
+    <axis xyz="1 0 0"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 0.0, "max_force": 3.4028234663852886e+38, "stiffness": 0.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_wheel_j2" type="continuous">
+    <origin xyz="0 0.0395 -0.1005" rpy="0 0 3.14159265"/>
+    <parent link="L_wheel_l1"/>
+    <child link="L_wheel_l2"/>
+    <axis xyz="0 1 0"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 10.0, "max_force": 16.0, "stiffness": 0.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_wheel_j2" type="continuous">
+    <origin xyz="0 -0.0395 -0.1005" rpy="0 0 3.14159265"/>
+    <parent link="R_wheel_l1"/>
+    <child link="R_wheel_l2"/>
+    <axis xyz="0 -1 0"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 10.0, "max_force": 16.0, "stiffness": 0.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="torso_j2" type="revolute">
+    <origin xyz="0.396 0 0.082" rpy="0 0 0"/>
+    <parent link="torso_l1"/>
+    <child link="torso_l2"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="0" upper="3.14099983" velocity="0.89999991"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 380.0, "max_force": 380.0, "stiffness": 3800.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="torso_j3" type="revolute">
+    <origin xyz="-0.40718001 0 0.09763999" rpy="0 0 0"/>
+    <parent link="torso_l2"/>
+    <child link="torso_l3"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="100.0" lower="-1.56999991" upper="1.56999991" velocity="0.89999991"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 490.0, "max_force": 380.0, "stiffness": 4900.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_arm_j1" type="revolute">
+    <origin xyz="-0.05908 0.16946 0.44527999" rpy="0 0 0"/>
+    <parent link="torso_l3"/>
+    <child link="L_arm_l1"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-3.07099998" upper="3.07099998" velocity="2.40000003"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 115.0, "max_force": 150.0, "stiffness": 1150.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_arm_j1" type="revolute">
+    <origin xyz="-0.05908 -0.16946 0.44527999" rpy="0 0 0"/>
+    <parent link="torso_l3"/>
+    <child link="R_arm_l1"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="100.0" lower="-3.07099998" upper="3.07099998" velocity="2.40000003"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 115.0, "max_force": 150.0, "stiffness": 1150.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="head_j1" type="revolute">
+    <origin xyz="-0.13258 -0.0725 0.45927999" rpy="0 0 0"/>
+    <parent link="torso_l3"/>
+    <child link="head_l1"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-1.4829999" upper="1.4829999" velocity="3.19999977"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 60.0, "max_force": 6.0, "stiffness": 300.0, "target_position": -41.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_arm_j2" type="revolute">
+    <origin xyz="0.04000001 0.06 0.0454" rpy="0 0 0"/>
+    <parent link="L_arm_l1"/>
+    <child link="L_arm_l2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="100.0" lower="-0.45299997" upper="1.55299989" velocity="2.40000003"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 90.0, "max_force": 150.0, "stiffness": 900.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_arm_j2" type="revolute">
+    <origin xyz="0.04000001 -0.06 0.0454" rpy="0 0 0"/>
+    <parent link="R_arm_l1"/>
+    <child link="R_arm_l2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="100.0" lower="-1.55299989" upper="0.45299997" velocity="2.40000003"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 90.0, "max_force": 150.0, "stiffness": 900.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="head_j2" type="revolute">
+    <origin xyz="0 0.0725 -0.0035" rpy="0 0 0"/>
+    <parent link="head_l1"/>
+    <child link="head_l2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="100.0" lower="-2.79200003" upper="2.79200003" velocity="3.19999977"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 60.0, "max_force": 2.5, "stiffness": 300.0, "target_position": -137.40000915527344}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_arm_j3" type="revolute">
+    <origin xyz="0.16439999 0 -0.04299998" rpy="0 0 0"/>
+    <parent link="L_arm_l2"/>
+    <child link="L_arm_l3"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="-3.07099998" upper="3.07099998" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 74.0, "max_force": 80.0, "stiffness": 740.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_arm_j3" type="revolute">
+    <origin xyz="0.16439999 -0 -0.04299998" rpy="0 0 0"/>
+    <parent link="R_arm_l2"/>
+    <child link="R_arm_l3"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="-3.07099998" upper="3.07099998" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 74.0, "max_force": 80.0, "stiffness": 740.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="head_j3" type="revolute">
+    <origin xyz="0 0.002 0.04950002" rpy="0 0 0"/>
+    <parent link="head_l2"/>
+    <child link="head_l3"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="100.0" lower="-1.37799998" upper="1.4829999" velocity="3.19999977"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 60.0, "max_force": 6.0, "stiffness": 300.0, "target_position": -71.80000305175781}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_arm_j4" type="revolute">
+    <origin xyz="0.113 0.0433 0.06000002" rpy="0 0 0"/>
+    <parent link="L_arm_l3"/>
+    <child link="L_arm_l4"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-3.07099998" upper="0.24399998" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 34.0, "max_force": 80.0, "stiffness": 340.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_arm_j4" type="revolute">
+    <origin xyz="0.113 0.0433 0.06000002" rpy="0 0 0"/>
+    <parent link="R_arm_l3"/>
+    <child link="R_arm_l4"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-3.07099998" upper="0.24399998" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 34.0, "max_force": 80.0, "stiffness": 340.0, "target_position": -88.5999984741211}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_arm_j5" type="revolute">
+    <origin xyz="0.1938 -0.0434 -0.04" rpy="0 0 0"/>
+    <parent link="L_arm_l4"/>
+    <child link="L_arm_l5"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="-3.07099998" upper="3.07099998" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 18.0, "max_force": 25.0, "stiffness": 174.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_arm_j5" type="revolute">
+    <origin xyz="0.1938 -0.0434 -0.04" rpy="0 0 0"/>
+    <parent link="R_arm_l4"/>
+    <child link="R_arm_l5"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="-3.07099998" upper="3.07099998" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 18.0, "max_force": 25.0, "stiffness": 174.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_arm_j6" type="revolute">
+    <origin xyz="0.07619999 0.0319 -0.00000002" rpy="0 0 0"/>
+    <parent link="L_arm_l5"/>
+    <child link="L_arm_l6"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-1.39600001" upper="1.39600001" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 12.0, "max_force": 25.0, "stiffness": 120.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_arm_j6" type="revolute">
+    <origin xyz="0.07619999 -0.0319 -0.00000002" rpy="0 0 0"/>
+    <parent link="R_arm_l5"/>
+    <child link="R_arm_l6"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="100.0" lower="-1.39600001" upper="1.39600001" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 12.0, "max_force": 25.0, "stiffness": 120.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_arm_j7" type="revolute">
+    <origin xyz="0.06500001 -0.032 0.0319" rpy="0 0 0"/>
+    <parent link="L_arm_l6"/>
+    <child link="L_arm_l7"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="100.0" lower="-1.37799998" upper="1.11699994" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 8.0, "max_force": 25.0, "stiffness": 80.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="R_arm_j7" type="revolute">
+    <origin xyz="0.06500001 0.032 0.0319" rpy="0 0 0"/>
+    <parent link="R_arm_l6"/>
+    <child link="R_arm_l7"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="100.0" lower="-1.11699994" upper="1.37799998" velocity="2.6999998"/>
+    <dynamics friction="0"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 8.0, "max_force": 25.0, "stiffness": 80.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="L_arm_j8" type="fixed">
+    <origin xyz="0.11597 -0 -0.03200001" rpy="0 1.57079007 0"/>
+    <parent link="L_arm_l7"/>
+    <child link="L_arm_l8"/>
+  </joint>
+  <joint name="R_arm_j8" type="fixed">
+    <origin xyz="0.11597 0 -0.03200001" rpy="0 1.57079007 0"/>
+    <parent link="R_arm_l7"/>
+    <child link="R_arm_l8"/>
+  </joint>
+  <joint name="L_hand_mount" type="fixed">
+    <origin xyz="0 0 0.00000001" rpy="3.14159265 -0.00000629 3.14159265"/>
+    <parent link="L_arm_l8"/>
+    <child link="left_hand_base_link"/>
+  </joint>
+  <joint name="R_hand_mount" type="fixed">
+    <origin xyz="0 0.0002 0.00000001" rpy="3.14159265 -0.00000629 3.14159265"/>
+    <parent link="R_arm_l8"/>
+    <child link="right_hand_base_link"/>
+  </joint>
+  <joint name="left_hand_index_bend_joint" type="revolute">
+    <origin xyz="0.02650002 -0.0065 -0.0899" rpy="0 -0.00000003 0"/>
+    <parent link="left_hand_base_link"/>
+    <child link="left_hand_index_bend_link"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="100.0" lower="-0.17499999" upper="0.17499999" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": -10.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_mid_joint1" type="revolute">
+    <origin xyz="0.00400002 -0.0065 -0.1082" rpy="3.14159265 -0.00000003 0"/>
+    <parent link="left_hand_base_link"/>
+    <child link="left_hand_mid_link1"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_pinky_joint1" type="revolute">
+    <origin xyz="-0.03599998 -0.0065 -0.1022" rpy="3.14159265 -0.00000003 0"/>
+    <parent link="left_hand_base_link"/>
+    <child link="left_hand_pinky_link1"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_ring_joint1" type="revolute">
+    <origin xyz="-0.01599998 -0.0065 -0.1052" rpy="3.14159265 -0.00000003 0"/>
+    <parent link="left_hand_base_link"/>
+    <child link="left_hand_ring_link1"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_thumb_bend_joint" type="revolute">
+    <origin xyz="0.02280002 -0.0095 -0.0305" rpy="0 0.00000003 3.14159265"/>
+    <parent link="left_hand_base_link"/>
+    <child link="left_hand_thumb_bend_link"/>
+    <axis xyz="0 0 -1"/>
+    <limit effort="100.0" lower="0" upper="1.82999993" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 37.70000076293945}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_index_bend_joint" type="revolute">
+    <origin xyz="0.02650002 0.0065 -0.0899" rpy="0 -0.00000003 0"/>
+    <parent link="right_hand_base_link"/>
+    <child link="right_hand_index_bend_link"/>
+    <axis xyz="0 -1 0"/>
+    <limit effort="100.0" lower="-0.17499999" upper="0.17499999" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_mid_joint1" type="revolute">
+    <origin xyz="0.00400002 0.0065 -0.1082" rpy="0 -0.00000003 0"/>
+    <parent link="right_hand_base_link"/>
+    <child link="right_hand_mid_link1"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_pinky_joint1" type="revolute">
+    <origin xyz="-0.03599998 0.0065 -0.1022" rpy="0 -0.00000003 0"/>
+    <parent link="right_hand_base_link"/>
+    <child link="right_hand_pinky_link1"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_ring_joint1" type="revolute">
+    <origin xyz="-0.01599998 0.0065 -0.1052" rpy="0 -0.00000003 0"/>
+    <parent link="right_hand_base_link"/>
+    <child link="right_hand_ring_link1"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_thumb_bend_joint" type="revolute">
+    <origin xyz="0.02280002 0.0095 -0.0305" rpy="0 -0.00000003 0"/>
+    <parent link="right_hand_base_link"/>
+    <child link="right_hand_thumb_bend_link"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="100.0" lower="0" upper="1.82999993" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_index_joint1" type="revolute">
+    <origin xyz="0 0 -0.0178" rpy="-3.14159265 0 0"/>
+    <parent link="left_hand_index_bend_link"/>
+    <child link="left_hand_index_rota_link1"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_mid_joint2" type="revolute">
+    <origin xyz="0 0 0.0558" rpy="0 0 0"/>
+    <parent link="left_hand_mid_link1"/>
+    <child link="left_hand_mid_link2"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_pinky_joint2" type="revolute">
+    <origin xyz="0 0 0.0558" rpy="0 0 0"/>
+    <parent link="left_hand_pinky_link1"/>
+    <child link="left_hand_pinky_link2"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_ring_joint2" type="revolute">
+    <origin xyz="0 0 0.0558" rpy="0 0 0"/>
+    <parent link="left_hand_ring_link1"/>
+    <child link="left_hand_ring_link2"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 36.900001525878906}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_thumb_rota_joint1" type="revolute">
+    <origin xyz="-0.02859863 0.00831766 0.00177996" rpy="-0.26179942 -0 3.10089241"/>
+    <parent link="left_hand_thumb_bend_link"/>
+    <child link="left_hand_thumb_rota_link1"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-1.04999986" upper="1.56999991" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": -2.200000047683716}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_index_joint1" type="revolute">
+    <origin xyz="0 0 -0.0178" rpy="0 0 0"/>
+    <parent link="right_hand_index_bend_link"/>
+    <child link="right_hand_index_rota_link1"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_mid_joint2" type="revolute">
+    <origin xyz="0 0 -0.0558" rpy="0 0 0"/>
+    <parent link="right_hand_mid_link1"/>
+    <child link="right_hand_mid_link2"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.93999994" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_pinky_joint2" type="revolute">
+    <origin xyz="0 0 -0.0558" rpy="0 0 0"/>
+    <parent link="right_hand_pinky_link1"/>
+    <child link="right_hand_pinky_link2"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_ring_joint2" type="revolute">
+    <origin xyz="0 0 -0.0558" rpy="0 0 0"/>
+    <parent link="right_hand_ring_link1"/>
+    <child link="right_hand_ring_link2"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_thumb_rota_joint1" type="revolute">
+    <origin xyz="0.028599 0.0083177 0.00178" rpy="0.2618 0 0.0407"/>
+    <parent link="right_hand_thumb_bend_link"/>
+    <child link="right_hand_thumb_rota_link1"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-1.04999986" upper="1.56999991" velocity="8.63000014"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 1.100000023841858, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_index_joint2" type="revolute">
+    <origin xyz="0 0 0.0558" rpy="0 0 0"/>
+    <parent link="left_hand_index_rota_link1"/>
+    <child link="left_hand_index_rota_link2"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="left_hand_thumb_rota_joint2" type="revolute">
+    <origin xyz="0.0553 0 0" rpy="0.00000049 -0.00000001 0.00000008"/>
+    <parent link="left_hand_thumb_rota_link1"/>
+    <child link="left_hand_thumb_rota_link2"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-0.16999999" upper="1.82999993" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 38.70000076293945}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_index_joint2" type="revolute">
+    <origin xyz="0 0 -0.0558" rpy="0 0 0"/>
+    <parent link="right_hand_index_rota_link1"/>
+    <child link="right_hand_index_rota_link2"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="100.0" lower="0" upper="1.91999986" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+  <joint name="right_hand_thumb_rota_joint2" type="revolute">
+    <origin xyz="0.0553 -0 0" rpy="-0.00000013 -0 -0.00000002"/>
+    <parent link="right_hand_thumb_rota_link1"/>
+    <child link="right_hand_thumb_rota_link2"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="100.0" lower="-0.17499999" upper="1.82999993" velocity="14.38000036"/>
+    <dynamics friction="1"/>
+    <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
+  </joint>
+</robot>

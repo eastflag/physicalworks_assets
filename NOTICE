@@ -1,0 +1,33 @@
+physicalworks_assets — third-party notices
+(랩이 만든 부분은 MIT, LICENSE 참조. 아래 구성요소는 각자의 라이선스를 따른다. chomp_ik 의 NOTICE 와 같은 형식.)
+
+Dexmate URDF (dexmate-urdf 0.8.4)
+Copyright 2025 Dexmate Inc.
+Apache-2.0; full text in licenses/dexmate-urdf-Apache-2.0.txt (also robots/dexmate/LICENSE).
+Source: https://github.com/dexmate-ai/dexmate-urdf (PyPI dexmate-urdf), via lab fork
+        https://glab.cloudrobot.link/future_robotics_lab_rcs_humanoid/dexmate-urdf branch cns, commit f907eb8.
+Location: robots/dexmate/ (python package `dexmate_urdf`, humanoid/, hands/{dexs_gripper,dexd_gripper,f5d6_hand}).
+Modifications: robots/paths.py and __init__.py data root (2 lines); content.py variant properties;
+               added combined end-effector URDFs under humanoid/vega_1p (xhand, koras, hook, mitten, robotiq_2f85, robotiq_2f85_gripper_adapter)
+               and Isaac USDs under usd/vega_1p (converted from these and the meshes below).
+Commercial use: permitted under Apache-2.0 (keep notices, state changes — done here).
+
+Robotiq 2F-85 gripper meshes and standalone URDF/USD
+Location: robots/robotiq/hands/robotiq_2f85_gripper/; also referenced by vega_1p_robotiq_2f85*.urdf and vega_1p_2f85_gripper.usd.
+Source: lab fork dexmate-urdf working tree and ~/external_repos/URDF — ORIGINAL SOURCE AND LICENSE NOT VERIFIED
+        (likely ros-industrial/robotiq, BSD-2-Clause). Confirm before any external distribution; add full text to licenses/.
+
+Robotera XHand hand model (xhand_2_25: URDF, USD, MJCF, meshes) and the XHand meshes inside vega_1p_xhand.urdf / vega_1p_xhand.usd
+Location: robots/robotera/hands/xhand_2_25/, robots/dexmate/humanoid/vega_1p/vega_1p_xhand*, robots/dexmate/usd/vega_1p/vega_1p_xhand.usd.
+Source: lab fork dexmate-urdf xhand_2_25_.zip and ~/dex/urdf — ORIGINAL SOURCE AND LICENSE NOT VERIFIED (no license in the archive).
+        Confirm Robotera's terms before any external distribution.
+
+KORAS gripper box approximation (vega_1p_koras.urdf/.srdf)
+Lab-authored geometry ported from chomp_ik (feature/real-robot-integration); no third-party meshes. MIT (LICENSE).
+
+Isaac USD stages (robots/dexmate/usd/vega_1p/*.usd, SubUSDs, configuration)
+Converted by the lab (unitree_sim_isaaclab branch cns, commit 7a46689) from the models above; each USD inherits the license of the
+meshes it embeds (Dexmate Apache-2.0 for the base robot; Robotiq/XHand as unverified above). Lab-authored parts MIT.
+
+Lab-authored hands (robots/lab/hands: mitten, hook, robotiq_2f85_gripper_adapter)
+Copyright 2026 LG CNS PhysicalWorks team. MIT (LICENSE).

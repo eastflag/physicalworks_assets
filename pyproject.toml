@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physicalworks-assets"
+version = "0.3.0"
+description = "PhysicalWorks shared assets: robot descriptions by vendor (dexmate_urdf package included), objects, scenes, Isaac stages"
+requires-python = ">=3.10"
+dependencies = []
+
+# 저장소 루트 = physicalworks_assets 패키지. robots/dexmate 는 import 이름 dexmate_urdf 로도 노출 (dexcontrol·dexbot_utils·teleop IK 가 그 이름을 쓴다).
+[tool.setuptools]
+package-dir = {"physicalworks_assets" = ".", "dexmate_urdf" = "robots/dexmate"}
+packages = ["physicalworks_assets", "dexmate_urdf", "dexmate_urdf.robots"]
+
+[tool.setuptools.package-data]
+physicalworks_assets = ["robots/*.json", "robots/dexmate/usd/**/*", "robots/robotera/**/*", "robots/robotiq/**/*", "robots/lab/**/*", "objects/**/*", "scenes/**/*", "isaac/**/*", "README.md"]
+dexmate_urdf = ["LICENSE", "humanoid/**/*", "hands/**/*"]

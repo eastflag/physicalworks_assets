@@ -1,0 +1,27 @@
+{
+ "label": "화분",
+ "shape": "cylinder",
+ "size": [
+  0.1,
+  0.15
+ ],
+ "color": "#b5654a",
+ "mesh": null,
+ "grasps": [
+  {
+   "id": "above",
+   "xyz": [
+    0,
+    0,
+    0.3
+   ],
+   "rpy": [
+    0,
+    -90,
+    0
+   ],
+   "note": "물 주기 위치(화분 위 15cm)"
+  }
+ ],
+ "vision_prompt": "flower pot ."
+}
