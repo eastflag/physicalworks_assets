@@ -1,5 +1,6 @@
 {
  "label": "Dexmate Vega (vega_1p)",
+ "camera_frame": "zed_depth_frame",
  "package": "dexmate_urdf",
  "config_env": "ROBOT_CONFIG",
  "urdf": {
