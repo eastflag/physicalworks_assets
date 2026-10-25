@@ -1768,4 +1768,26 @@
     <dynamics friction="1"/>
     <!-- isaac:source_drive {"armature": 0.0, "drive": {"damping": 20.0, "max_force": 0.4000000059604645, "stiffness": 400.0, "target_position": 0.0}, "instance": "angular", "source": "physx"} -->
   </joint>
+  <!-- ZED 머리 카메라 프레임 — vega_1p.urdf 와 동일 (헤드 카메라 시점·비전 FK 용) -->
+  <link name="zed_depth_frame" />
+  <joint name="zed_left_depth_mount" type="fixed">
+    <origin xyz="0.025 0.023 0.0489" rpy="-1.57079 0 -1.57079" />
+    <parent link="head_l3" />
+    <child link="zed_depth_frame" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="zed_left_camera" />
+  <joint name="zed_left_camera_mount" type="fixed">
+    <origin xyz="0.0365 0.023 0.0489" rpy="-1.57079 0 -1.57079" />
+    <parent link="head_l3" />
+    <child link="zed_left_camera" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="zed_right_camera" />
+  <joint name="zed_right_camera_mount" type="fixed">
+    <origin xyz="0.0365 -0.027 0.0489" rpy="-1.57079 0 -1.57079" />
+    <parent link="head_l3" />
+    <child link="zed_right_camera" />
+    <axis xyz="0 0 0" />
+  </joint>
 </robot>
