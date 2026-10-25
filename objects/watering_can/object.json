@@ -11,7 +11,8 @@
  "mesh_note": "IKEA PS 2002 빨간 물뿌리개 — cloid_manipulation robot_status_web/assets/objects/ikea_ps2002_red 사본(CGTrader 구매 자산, 조직 내부용·재배포 금지). 원점 = 바닥 중심, +X 주둥이, Z 위. 주둥이 끝 [0.194, 0, 0.319]",
  "grasps": [
   {
-   "id": "handle",
+   "id": "handle_left",
+   "side": "left",
    "xyz": [
     -0.137,
     0.0,
@@ -22,10 +23,11 @@
     0,
     -90
    ],
-   "note": "손잡이 아래 곧은 부분(cloid grip.json) — 왼손 수직 접근"
+   "note": "손잡이 아래 곧은 부분(cloid grip.json) — 왼손. 방향은 임시값, 실기에서 ✎ 로 조정"
   },
   {
    "id": "handle_right",
+   "side": "right",
    "xyz": [
     -0.137,
     0.0,
@@ -36,7 +38,7 @@
     0,
     90
    ],
-   "note": "손잡이 — 오른손"
+   "note": "손잡이 아래 곧은 부분 — 오른손. 방향은 임시값, 실기에서 ✎ 로 조정"
   }
  ],
  "vision_prompt": "watering can .",

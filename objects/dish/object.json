@@ -20,7 +20,8 @@
     46,
     130
    ],
-   "note": "접시 위에서 잡기 — 왼손 (레코딩 L_ee 실측: 접시 중심 위 8cm)"
+   "note": "접시 위에서 잡기 — 왼손 (레코딩 L_ee 실측: 접시 중심 위 8cm)",
+   "side": "left"
   }
  ],
  "vision_prompt": "white dish .",

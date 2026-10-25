@@ -21,7 +21,8 @@
     30,
     -38
    ],
-   "note": "위에서 집기 — 오른손 (레코딩 wipe_red_marker R_ee 실측 평균)"
+   "note": "위에서 집기 — 오른손 (레코딩 wipe_red_marker R_ee 실측 평균)",
+   "side": "right"
   },
   {
    "id": "top_left",
@@ -35,7 +36,8 @@
     46,
     130
    ],
-   "note": "위에서 집기 — 왼손 (레코딩 L_ee 실측)"
+   "note": "위에서 집기 — 왼손 (레코딩 L_ee 실측)",
+   "side": "left"
   }
  ],
  "vision_prompt": "green sponge .",
