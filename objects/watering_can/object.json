@@ -8,37 +8,37 @@
  ],
  "color": "#a60604",
  "mesh": "meshes/watering_can_red.obj",
- "mesh_note": "IKEA PS 2002 빨간 물뿌리개 — cloid_manipulation robot_status_web/assets/objects/ikea_ps2002_red 사본(CGTrader 구매 자산, 조직 내부용·재배포 금지). 원점 = 바닥 중심, +X 주둥이, Z 위. 주둥이 끝 [0.194, 0, 0.319]",
+ "mesh_note": "IKEA PS 2002 빨간 물뿌리개 — cloid_manipulation robot_status_web/assets/objects/ikea_ps2002_red 사본(CGTrader 구매 자산, 조직 내부용·재배포 금지). 원점 = 바닥 중심, +X 주둥이, Z 위. 주둥이 끝 [0.194, 0, 0.319]. 손잡이 = 뒤쪽(x -0.145~-0.06) 세로 D형, z 0.05~0.22; cloid grip.json 의 아래 곧은 부분 [-0.137,0,0.10] 은 평행 그리퍼용",
  "grasps": [
   {
    "id": "handle_left",
    "side": "left",
    "xyz": [
-    -0.137,
+    -0.1,
     0.0,
-    0.1
+    0.28
    ],
    "rpy": [
-    -35,
-    0,
-    -90
+    -175,
+    46,
+    130
    ],
-   "note": "손잡이 아래 곧은 부분(cloid grip.json) — 왼손. 방향은 임시값, 실기에서 ✎ 로 조정"
+   "note": "손잡이 위에서 집기 — 왼손 (손 베이스 바닥 위 28cm, 손잡이 꼭대기 ≈22cm). 방향은 레코딩 실측(접시) 값"
   },
   {
    "id": "handle_right",
    "side": "right",
    "xyz": [
-    -0.137,
+    -0.1,
     0.0,
-    0.1
+    0.28
    ],
    "rpy": [
-    35,
-    0,
-    90
+    -134,
+    30,
+    -38
    ],
-   "note": "손잡이 아래 곧은 부분 — 오른손. 방향은 임시값, 실기에서 ✎ 로 조정"
+   "note": "손잡이 위에서 집기 — 오른손 (손 베이스 바닥 위 28cm). base_pose·허리 세운 자세에서 접근·쥐기 IK 도달 확인(2026-10-26)"
   }
  ],
  "vision_prompt": "watering can .",
