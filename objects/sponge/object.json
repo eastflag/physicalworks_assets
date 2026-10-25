@@ -4,7 +4,7 @@
  "size": [
   0.11,
   0.075,
-  0.035
+  0.07
  ],
  "color": "#3cb371",
  "mesh": null,
@@ -14,7 +14,7 @@
    "xyz": [
     0.0,
     0.0,
-    0.035
+    0.07
    ],
    "rpy": [
     35,
@@ -28,7 +28,7 @@
    "xyz": [
     0.0,
     0.0,
-    0.035
+    0.07
    ],
    "rpy": [
     -35,
@@ -41,5 +41,35 @@
  "vision_prompt": "green sponge .",
  "molmo_points": {
   "grasp": "the center of the green sponge"
- }
+ },
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.11,
+    0.075,
+    0.02
+   ],
+   "color": "#f4f1e6",
+   "xyz": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.11,
+    0.075,
+    0.05
+   ],
+   "color": "#3cb371",
+   "xyz": [
+    0,
+    0,
+    0.02
+   ]
+  }
+ ]
 }
