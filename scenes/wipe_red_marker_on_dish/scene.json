@@ -4,7 +4,7 @@
   "vega"
  ],
  "instruction": "clean the red marker on the dish",
- "note": "레코딩 ~/ssd2/rec/wipe_red_marker episode_002 첫 프레임을 카메라 모델(K_DEFAULT·zed_depth_frame FK)로 테이블 평면에 투영해 배치: 테이블 앞선 x≈0.50·뒷선 x≈1.0~1.1·폭 1.2 → 1.22×0.61 중심 x 0.78, 윗면 z 0.75(손 FK). 접시 ≈ (0.79, 0.20), 스펀지 ≈ (0.93, -0.05)(ep010 은 오른쪽 앞). random 범위는 🎲 물체 다시 놓기가 쓴다.",
+ "note": "레코딩 ~/ssd2/rec/wipe_red_marker episode_002 첫 프레임을 카메라 모델(K_DEFAULT·zed_depth_frame FK)로 테이블 평면에 투영해 배치: 테이블 앞선 x≈0.50·뒷선 x≈1.0~1.1·폭 1.2 → 1.22×0.61 중심 x 0.78, 윗면 z 0.75(손 FK). 접시 ≈ (0.79, 0.20), 스펀지 ≈ (0.93, -0.05)(ep010 은 오른쪽 앞). random 범위는 🎲 물체 다시 놓기가 쓴다. 접시 marks = 빨간 마커(씬 상태: 🔴 토글, 스펀지가 닿으며 지나가면 지워짐).",
  "objects": [
   {
    "id": "table",
@@ -52,10 +52,22 @@
      0.84
     ],
     "y": [
-     0.15,
-     0.32
+     0.12,
+     0.26
     ]
-   }
+   },
+   "marks": [
+    {
+     "id": "marker",
+     "xy": [
+      0.0,
+      -0.05
+     ],
+     "r": 0.02,
+     "color": "#d1313d",
+     "on": true
+    }
+   ]
   },
   {
    "id": "sponge",
