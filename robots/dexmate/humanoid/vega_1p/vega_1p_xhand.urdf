@@ -1790,4 +1790,17 @@
     <child link="zed_right_camera" />
     <axis xyz="0 0 0" />
   </joint>
+  <!-- EE 프레임 — vega_1p.urdf 와 동일 (Task Studio·텔레옵 IK 목표: 손 변형과 무관하게 같은 지점·방향) -->
+  <link name="L_ee" />
+  <joint name="L_ee_j0" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 -1.57079" />
+    <parent link="L_arm_l8" />
+    <child link="L_ee" />
+  </joint>
+  <link name="R_ee" />
+  <joint name="R_ee_j0" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 1.57079" />
+    <parent link="R_arm_l8" />
+    <child link="R_ee" />
+  </joint>
 </robot>
