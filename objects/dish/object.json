@@ -1,0 +1,31 @@
+{
+ "label": "접시",
+ "shape": "cylinder",
+ "size": [
+  0.12,
+  0.025
+ ],
+ "color": "#f2f2f2",
+ "mesh": null,
+ "grasps": [
+  {
+   "id": "rim_left",
+   "xyz": [
+    0.0,
+    0.11,
+    0.0125
+   ],
+   "rpy": [
+    -35,
+    0,
+    -90
+   ],
+   "note": "접시 왼쪽 테두리 — 왼손"
+  }
+ ],
+ "vision_prompt": "white dish .",
+ "molmo_points": {
+  "marker": "the red marker stain on the dish",
+  "rim": "the near rim of the dish"
+ }
+}

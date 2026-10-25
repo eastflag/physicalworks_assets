@@ -1,40 +1,41 @@
 {
  "label": "물뿌리개",
- "shape": "cylinder",
+ "shape": "mesh",
  "size": [
-  0.07,
-  0.22
+  0.346,
+  0.125,
+  0.326
  ],
- "color": "#4a7fb5",
- "mesh": null,
- "mesh_note": "실물 메시(glb) 확보 시 교체. 원점 = 바닥 중심",
+ "color": "#a60604",
+ "mesh": "meshes/watering_can_red.obj",
+ "mesh_note": "IKEA PS 2002 빨간 물뿌리개 — cloid_manipulation robot_status_web/assets/objects/ikea_ps2002_red 사본(CGTrader 구매 자산, 조직 내부용·재배포 금지). 원점 = 바닥 중심, +X 주둥이, Z 위. 주둥이 끝 [0.194, 0, 0.319]",
  "grasps": [
   {
+   "id": "handle",
    "xyz": [
+    -0.137,
     0.0,
-    -0.05,
-    0.16
+    0.1
    ],
    "rpy": [
     -35,
     0,
     -90
    ],
-   "id": "handle",
-   "note": "손잡이 — 왼손 수직 접근"
+   "note": "손잡이 아래 곧은 부분(cloid grip.json) — 왼손 수직 접근"
   },
   {
+   "id": "handle_right",
    "xyz": [
+    -0.137,
     0.0,
-    0.05,
-    0.16
+    0.1
    ],
    "rpy": [
     35,
     0,
     90
    ],
-   "id": "handle_right",
    "note": "손잡이 — 오른손"
   }
  ],

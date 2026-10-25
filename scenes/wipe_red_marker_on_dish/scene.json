@@ -1,0 +1,91 @@
+{
+ "label": "접시의 빨간 자국 닦기 (wipe red marker on dish)",
+ "robots": [
+  "vega"
+ ],
+ "instruction": "clean the red marker on the dish",
+ "note": "레코딩 ~/ssd2/rec/wipe_red_marker 기준: 검정 접이식 테이블(1.22×0.61, 윗면 z 0.75), 왼쪽 접시(빨간 자국), 오른쪽 초록 스펀지. 손 궤적 FK: 접시 (0.62, 0.30), 스펀지 (0.78, 0.12)~(0.75, -0.15). random 범위는 🎲 물체 다시 놓기가 쓴다.",
+ "objects": [
+  {
+   "id": "table",
+   "label": "검정 테이블",
+   "shape": "box",
+   "size": [
+    0.61,
+    1.22,
+    0.02
+   ],
+   "legs": 0.73,
+   "pose": {
+    "xyz": [
+     0.7,
+     0.0,
+     0.73
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#2b2b2b",
+   "fixed": true
+  },
+  {
+   "id": "dish",
+   "object": "dish",
+   "pose": {
+    "xyz": [
+     0.62,
+     0.3,
+     0.75
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "random": {
+    "x": [
+     0.58,
+     0.66
+    ],
+    "y": [
+     0.24,
+     0.36
+    ]
+   }
+  },
+  {
+   "id": "sponge",
+   "object": "sponge",
+   "pose": {
+    "xyz": [
+     0.78,
+     0.05,
+     0.75
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "random": {
+    "x": [
+     0.7,
+     0.86
+    ],
+    "y": [
+     -0.18,
+     0.15
+    ],
+    "yaw": [
+     -40,
+     40
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "label": "초록 스펀지",
+ "shape": "box",
+ "size": [
+  0.11,
+  0.075,
+  0.035
+ ],
+ "color": "#3cb371",
+ "mesh": null,
+ "grasps": [
+  {
+   "id": "top",
+   "xyz": [
+    0.0,
+    0.0,
+    0.035
+   ],
+   "rpy": [
+    35,
+    0,
+    90
+   ],
+   "note": "위에서 집기 — 오른손"
+  },
+  {
+   "id": "top_left",
+   "xyz": [
+    0.0,
+    0.0,
+    0.035
+   ],
+   "rpy": [
+    -35,
+    0,
+    -90
+   ],
+   "note": "위에서 집기 — 왼손"
+  }
+ ],
+ "vision_prompt": "green sponge .",
+ "molmo_points": {
+  "grasp": "the center of the green sponge"
+ }
+}

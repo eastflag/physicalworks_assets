@@ -26,6 +26,7 @@ physicalworks_assets/            ← 저장소 루트 = 파이썬 패키지 (__i
 - 저장소에 두는 메시는 파일당 몇 MB 이하. 큰 것은 릴리스 wheel 로 배포(GitLab 패키지 레지스트리) — git-lfs 는 쓰지 않는다(`pip install git+…` 쪽에 lfs 가 없으면 포인터만 설치됨).
 - 물체 좌표: 물체 원점은 바닥 중심, z 위. 파지점(grasps)은 물체 기준 xyz(m)·rpy(deg).
 - 씬 좌표: 로봇 base 기준 m. `object` 가 있으면 objects/ 의 물체 인스턴스, 없으면 inline 형상(shape/size).
+- 씬 물체 선택 항목: `fixed`(고정물), 상자의 `legs`(윗판 아래 다리 길이 m — 테이블), `random: {x: [lo, hi], y: [..], yaw: [..]}`(Task Studio 🎲 물체 다시 놓기 범위). 물체 `mesh` 는 objects/<id>/ 기준 .obj/.glb (watering_can 메시는 CGTrader 구매 자산 — 조직 내부용).
 - 새 로봇·손: 만든 주체(벤더) 폴더 아래에. 로봇 색인 `robots/<robot>.json` 에 참조 추가. 파일당 몇 MB 이하로.
 
 ## 설치

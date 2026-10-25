@@ -18,7 +18,7 @@
     "xyz": [
      0.38,
      0.0,
-     0.74
+     0.73
     ],
     "rpy": [
      0,
@@ -26,8 +26,9 @@
      0
     ]
    },
-   "color": "#8a6d4b",
-   "fixed": true
+   "color": "#c49a6c",
+   "fixed": true,
+   "legs": 0.73
   },
   {
    "id": "can",
