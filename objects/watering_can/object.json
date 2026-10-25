@@ -11,22 +11,37 @@
  "mesh_note": "IKEA PS 2002 빨간 물뿌리개 — cloid_manipulation robot_status_web/assets/objects/ikea_ps2002_red 사본(CGTrader 구매 자산, 조직 내부용·재배포 금지). 원점 = 바닥 중심, +X 주둥이, Z 위. 주둥이 끝 [0.194, 0, 0.319]. 손잡이 = 뒤쪽(x -0.145~-0.06) 세로 D형, z 0.05~0.22; cloid grip.json 의 아래 곧은 부분 [-0.137,0,0.10] 은 평행 그리퍼용",
  "grasps": [
   {
-   "id": "handle_left",
-   "side": "left",
+   "id": "handle_side_right",
+   "side": "right",
    "xyz": [
-    -0.1,
+    -0.237,
     0.0,
-    0.28
+    0.15
    ],
    "rpy": [
-    -175,
-    46,
-    130
+    113.2,
+    14.9,
+    121.9
    ],
-   "note": "손잡이 위에서 집기 — 왼손 (손 베이스 바닥 위 28cm, 손잡이 꼭대기 ≈22cm). 방향은 레코딩 실측(접시) 값"
+   "note": "손잡이 옆에서 쥐기 — 오른손, 로봇 쪽(-x)에서 접근해 세로 손잡이를 감쌈 (손 베이스 = 손잡이 뒤 10cm, 바닥 위 15cm). 방향 = 실기 캡처 bottle_picknplace R_ee"
   },
   {
-   "id": "handle_right",
+   "id": "handle_side_left",
+   "side": "left",
+   "xyz": [
+    -0.237,
+    0.0,
+    0.15
+   ],
+   "rpy": [
+    -113.2,
+    14.9,
+    -121.9
+   ],
+   "note": "손잡이 옆에서 쥐기 — 왼손 (bottle_picknplace L_ee 방향)"
+  },
+  {
+   "id": "handle_top_right",
    "side": "right",
    "xyz": [
     -0.1,
@@ -38,12 +53,37 @@
     30,
     -38
    ],
-   "note": "손잡이 위에서 집기 — 오른손 (손 베이스 바닥 위 28cm). base_pose·허리 세운 자세에서 접근·쥐기 IK 도달 확인(2026-10-26)"
+   "note": "손잡이 위에서 집기 — 오른손 (대안)"
+  },
+  {
+   "id": "handle_top_left",
+   "side": "left",
+   "xyz": [
+    -0.1,
+    0.0,
+    0.28
+   ],
+   "rpy": [
+    -175,
+    46,
+    130
+   ],
+   "note": "손잡이 위에서 집기 — 왼손 (대안)"
   }
  ],
  "vision_prompt": "watering can .",
  "molmo_points": {
   "grasp": "the handle of the watering can",
   "spout": "the spout tip of the watering can"
+ },
+ "spout": [
+  0.194,
+  0.0,
+  0.319
+ ],
+ "pour": {
+  "tilt_deg": 45,
+  "axis": "y",
+  "note": "주둥이(+x)가 앞으로 숙여지도록 물체 y축 기준 피치. 45° 까지는 base_pose 오른손 측면 파지로 도달(60° 는 손이 몸 쪽으로 들어와 IK 실패, 2026-10-26)"
  }
 }
