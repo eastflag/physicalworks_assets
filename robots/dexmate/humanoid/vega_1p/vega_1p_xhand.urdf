@@ -1542,13 +1542,14 @@
     <parent link="R_arm_l7"/>
     <child link="R_arm_l8"/>
   </joint>
+  <!-- 랩 내부 어댑터(Vega 플랜지 ↔ XHand, 모델 없음) 두께 22mm = L/R_arm_l8 +z(손가락 쪽). 실물과 다르면 이 z 값을 조정 -->
   <joint name="L_hand_mount" type="fixed">
-    <origin xyz="0 0 0.00000001" rpy="3.14159265 -0.00000629 3.14159265"/>
+    <origin xyz="0 0 0.022" rpy="3.14159265 -0.00000629 3.14159265"/>
     <parent link="L_arm_l8"/>
     <child link="left_hand_base_link"/>
   </joint>
   <joint name="R_hand_mount" type="fixed">
-    <origin xyz="0 0.0002 0.00000001" rpy="3.14159265 -0.00000629 3.14159265"/>
+    <origin xyz="0 0.0002 0.022" rpy="3.14159265 -0.00000629 3.14159265"/>
     <parent link="R_arm_l8"/>
     <child link="right_hand_base_link"/>
   </joint>
