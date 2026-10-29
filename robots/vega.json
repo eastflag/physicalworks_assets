@@ -68,6 +68,10 @@
   "hook": "robots/lab/hands/hook",
   "robotiq_adapter": "robots/lab/hands/robotiq_2f85_gripper_adapter"
  },
+ "grasp_center": {
+  "xhand": [0.045, 0.0, 0.075]
+ },
+ "grasp_center_note": "EE 프레임(L_ee/R_ee) 기준 쥔 물체가 놓이는 점(m) — Task Studio 파지점 '수평·아래로' 맞춤의 회전 중심(물체가 손 안 그 자리에 남게). XHand = 텀블러 쥐기 단면 중심(손바닥 앞 4.5cm, 손 베이스에서 손가락 쪽 7.5cm, 2026-10-29 FK). 없는 EE 는 EE 원점",
  "ee_frames_by_urdf": {
   "koras": {
    "left": "L_koras_tip",
