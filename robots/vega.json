@@ -50,6 +50,7 @@
  },
  "camera_frames": {
   "head_left": "zed_left_camera",
+  "head_right": "zed_right_camera",
   "head_depth": "zed_depth_frame",
   "wrist_left": "L_wrist_camera",
   "wrist_right": "R_wrist_camera"
