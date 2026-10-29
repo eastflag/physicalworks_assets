@@ -1,0 +1,119 @@
+{
+ "label": "물병",
+ "shape": "cylinder",
+ "size": [
+  0.035,
+  0.21
+ ],
+ "color": "#bfe3f5",
+ "mesh": null,
+ "grasps": [
+  {
+   "id": "side_right",
+   "side": "right",
+   "xyz": [
+    -0.0385,
+    -0.0899,
+    0.1346
+   ],
+   "rpy": [
+    113.2,
+    14.9,
+    121.9
+   ],
+   "note": "옆에서 감싸 쥐기 — 몸통(지름 7cm) 바닥 위 9cm. 방향 = 실기 캡처 bottle_picknplace R_ee(물뿌리개 handle_side_* 와 같음), XHand 손 프레임에서 병 축이 손바닥 앞 (45,-5,75)mm(텀블러 쥐기 단면)을 지나게 손 베이스 위치를 계산한 뒤 2.5cm 바깥으로(2026-10-29 사용자가 뷰어에서 왼손 맞춤 — 엄지 뿌리·새끼손가락이 병에 묻히지 않고 손끝이 표면에 닿음). 더 낮게 쥐면 펴진 새끼손가락이 테이블 4cm 안으로 내려옴. 쥘 때 손 자세는 close_tumbler 권장(주먹 pos 0 은 손가락이 병을 1~2cm 뚫어 보임)"
+  },
+  {
+   "id": "side_left",
+   "side": "left",
+   "xyz": [
+    -0.0385,
+    0.0899,
+    0.1346
+   ],
+   "rpy": [
+    -113.2,
+    14.9,
+    -121.9
+   ],
+   "note": "옆에서 감싸 쥐기 — 몸통(지름 7cm) 바닥 위 9cm. 방향 = 실기 캡처 bottle_picknplace L_ee(물뿌리개 handle_side_* 와 같음), XHand 손 프레임에서 병 축이 손바닥 앞 (45,+5,75)mm(텀블러 쥐기 단면)을 지나게 손 베이스 위치를 계산한 뒤 2.5cm 바깥으로(2026-10-29 사용자가 뷰어에서 왼손 맞춤 — 엄지 뿌리·새끼손가락이 병에 묻히지 않고 손끝이 표면에 닿음). 더 낮게 쥐면 펴진 새끼손가락이 테이블 4cm 안으로 내려옴. 쥘 때 손 자세는 close_tumbler 권장(주먹 pos 0 은 손가락이 병을 1~2cm 뚫어 보임)"
+  }
+ ],
+ "vision_prompt": "water bottle .",
+ "molmo_points": {
+  "grasp": "the middle of the water bottle body"
+ },
+ "parts": [
+  {
+   "color": "#bfe3f5",
+   "opacity": 0.6,
+   "shape": "cylinder",
+   "size": [
+    0.035,
+    0.145
+   ],
+   "xyz": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "color": "#bfe3f5",
+   "opacity": 0.6,
+   "shape": "cylinder",
+   "size": [
+    0.035,
+    0.035
+   ],
+   "r_bottom": 0.035,
+   "r_top": 0.015,
+   "xyz": [
+    0,
+    0,
+    0.145
+   ]
+  },
+  {
+   "color": "#bfe3f5",
+   "opacity": 0.6,
+   "shape": "cylinder",
+   "size": [
+    0.0135,
+    0.012
+   ],
+   "xyz": [
+    0,
+    0,
+    0.18
+   ]
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.016,
+    0.004
+   ],
+   "color": "#8fd8cf",
+   "xyz": [
+    0,
+    0,
+    0.19
+   ]
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.015,
+    0.016
+   ],
+   "color": "#8fd8cf",
+   "xyz": [
+    0,
+    0,
+    0.194
+   ]
+  }
+ ],
+ "parts_note": "뷰어 표시용 조합 도형(원점 = 병 바닥 중심): 몸통(지름 7cm, 0~14.5cm) → 어깨 → 목 → 민트 뚜껑, 높이 21cm (2026-10-29 헤드캠 인식 영상의 투명 생수병). size 는 외접 원기둥(반지름 0.035·높이 0.21) — 받침·쥐기 판정용"
+}

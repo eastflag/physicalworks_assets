@@ -2,15 +2,15 @@
  "label": "바스켓",
  "shape": "box",
  "size": [
-  0.06,
+  0.16,
   0.15,
   0.06
  ],
  "inner_floor": 0.005,
- "color": "#c9a46a",
+ "color": "#ecece6",
  "mesh": null,
  "grasps": [],
- "vision_prompt": "basket .",
+ "vision_prompt": "white basket .",
  "molmo_points": {
   "center": "the center of the basket"
  },
@@ -18,11 +18,11 @@
   {
    "shape": "box",
    "size": [
-    0.06,
+    0.16,
     0.15,
     0.005
    ],
-   "color": "#b08a52",
+   "color": "#e2e2dc",
    "xyz": [
     0,
     0,
@@ -30,8 +30,8 @@
    ]
   },
   {
-   "color": "#c9a46a",
-   "opacity": 0.7,
+   "color": "#f4f4ef",
+   "opacity": 0.85,
    "shape": "box",
    "size": [
     0.004,
@@ -39,14 +39,14 @@
     0.06
    ],
    "xyz": [
-    0.028,
+    0.078,
     0,
     0
    ]
   },
   {
-   "color": "#c9a46a",
-   "opacity": 0.7,
+   "color": "#f4f4ef",
+   "opacity": 0.85,
    "shape": "box",
    "size": [
     0.004,
@@ -54,17 +54,17 @@
     0.06
    ],
    "xyz": [
-    -0.028,
+    -0.078,
     0,
     0
    ]
   },
   {
-   "color": "#c9a46a",
-   "opacity": 0.7,
+   "color": "#f4f4ef",
+   "opacity": 0.85,
    "shape": "box",
    "size": [
-    0.052,
+    0.152,
     0.004,
     0.06
    ],
@@ -75,11 +75,11 @@
    ]
   },
   {
-   "color": "#c9a46a",
-   "opacity": 0.7,
+   "color": "#f4f4ef",
+   "opacity": 0.85,
    "shape": "box",
    "size": [
-    0.052,
+    0.152,
     0.004,
     0.06
    ],
@@ -90,5 +90,5 @@
    ]
   }
  ],
- "parts_note": "뷰어 표시용(원점 = 바닥 중심): 바닥판 0.5cm + 벽 4mm 네 장, 바깥 6(x)×15(y)×6cm. inner_floor = 안 바닥 높이 — 안에 놓은 물체는 테두리가 아니라 여기에 앉는다(studio.rest_height)"
+ "parts_note": "뷰어 표시용(원점 = 바닥 중심): 흰 플라스틱 바스켓, 바닥판 0.5cm + 벽 4mm 네 장, 바깥 16(x, 로봇에서 멀어지는 쪽)×15(y)×6cm(사용자 실측). inner_floor = 안 바닥 높이 — 안에 놓은 물체는 테두리가 아니라 여기에 앉는다(studio.rest_height). 2026-10-29 헤드캠 영상 투영으로는 테두리가 약 22(x)×15(y)cm 로 보임 — 실측 재확인 필요"
 }
