@@ -1,0 +1,94 @@
+{
+ "label": "바스켓",
+ "shape": "box",
+ "size": [
+  0.06,
+  0.15,
+  0.06
+ ],
+ "inner_floor": 0.005,
+ "color": "#c9a46a",
+ "mesh": null,
+ "grasps": [],
+ "vision_prompt": "basket .",
+ "molmo_points": {
+  "center": "the center of the basket"
+ },
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.06,
+    0.15,
+    0.005
+   ],
+   "color": "#b08a52",
+   "xyz": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "color": "#c9a46a",
+   "opacity": 0.7,
+   "shape": "box",
+   "size": [
+    0.004,
+    0.15,
+    0.06
+   ],
+   "xyz": [
+    0.028,
+    0,
+    0
+   ]
+  },
+  {
+   "color": "#c9a46a",
+   "opacity": 0.7,
+   "shape": "box",
+   "size": [
+    0.004,
+    0.15,
+    0.06
+   ],
+   "xyz": [
+    -0.028,
+    0,
+    0
+   ]
+  },
+  {
+   "color": "#c9a46a",
+   "opacity": 0.7,
+   "shape": "box",
+   "size": [
+    0.052,
+    0.004,
+    0.06
+   ],
+   "xyz": [
+    0,
+    0.073,
+    0
+   ]
+  },
+  {
+   "color": "#c9a46a",
+   "opacity": 0.7,
+   "shape": "box",
+   "size": [
+    0.052,
+    0.004,
+    0.06
+   ],
+   "xyz": [
+    0,
+    -0.073,
+    0
+   ]
+  }
+ ],
+ "parts_note": "뷰어 표시용(원점 = 바닥 중심): 바닥판 0.5cm + 벽 4mm 네 장, 바깥 6(x)×15(y)×6cm. inner_floor = 안 바닥 높이 — 안에 놓은 물체는 테두리가 아니라 여기에 앉는다(studio.rest_height)"
+}

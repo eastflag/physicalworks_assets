@@ -1,0 +1,144 @@
+{
+ "label": "호리병 물병",
+ "shape": "cylinder",
+ "size": [
+  0.035,
+  0.21
+ ],
+ "color": "#9fd3f0",
+ "mesh": null,
+ "grasps": [
+  {
+   "id": "side_right",
+   "side": "right",
+   "xyz": [
+    -0.0385,
+    -0.0649,
+    0.1346
+   ],
+   "rpy": [
+    113.2,
+    14.9,
+    121.9
+   ],
+   "note": "옆에서 감싸 쥐기 — 아래 볼록부 윗쪽(바닥 위 9cm, 지름 5.6cm — 더 낮게 쥐면 펴진 새끼손가락이 테이블 4cm 안으로 내려옴). 방향 = 실기 캡처 bottle_picknplace R_ee(물뿌리개 handle_side_* 와 같음), XHand 손 프레임에서 병 축이 손바닥 앞 (45,-5,75)mm(텀블러 쥐기 단면)을 지나게 손 베이스 위치를 계산. 쥘 때 손 자세는 close_tumbler 권장(주먹 pos 0 은 손가락이 병을 1~2cm 뚫어 보임)"
+  },
+  {
+   "id": "side_left",
+   "side": "left",
+   "xyz": [
+    -0.0385,
+    0.0649,
+    0.1346
+   ],
+   "rpy": [
+    -113.2,
+    14.9,
+    -121.9
+   ],
+   "note": "옆에서 감싸 쥐기 — 아래 볼록부 윗쪽(바닥 위 9cm, 지름 5.6cm — 더 낮게 쥐면 펴진 새끼손가락이 테이블 4cm 안으로 내려옴). 방향 = 실기 캡처 bottle_picknplace L_ee(물뿌리개 handle_side_* 와 같음), XHand 손 프레임에서 병 축이 손바닥 앞 (45,+5,75)mm(텀블러 쥐기 단면)을 지나게 손 베이스 위치를 계산. 쥘 때 손 자세는 close_tumbler 권장(주먹 pos 0 은 손가락이 병을 1~2cm 뚫어 보임)"
+  }
+ ],
+ "vision_prompt": "water bottle .",
+ "molmo_points": {
+  "grasp": "the widest part of the lower bulb of the water bottle"
+ },
+ "parts": [
+  {
+   "shape": "cylinder",
+   "size": [
+    0.03,
+    0.012
+   ],
+   "r_bottom": 0.026,
+   "r_top": 0.031,
+   "color": "#9fd3f0",
+   "opacity": 0.75,
+   "xyz": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    1.0
+   ],
+   "scale": [
+    0.035,
+    0.035,
+    0.05
+   ],
+   "color": "#9fd3f0",
+   "opacity": 0.75,
+   "xyz": [
+    0,
+    0,
+    0.06
+   ]
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.022,
+    0.03
+   ],
+   "r_bottom": 0.026,
+   "r_top": 0.02,
+   "color": "#9fd3f0",
+   "opacity": 0.75,
+   "xyz": [
+    0,
+    0,
+    0.095
+   ]
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    1.0
+   ],
+   "scale": [
+    0.028,
+    0.028,
+    0.035
+   ],
+   "color": "#9fd3f0",
+   "opacity": 0.75,
+   "xyz": [
+    0,
+    0,
+    0.145
+   ]
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.014,
+    0.02
+   ],
+   "color": "#9fd3f0",
+   "opacity": 0.75,
+   "xyz": [
+    0,
+    0,
+    0.175
+   ]
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.016,
+    0.015
+   ],
+   "color": "#2463b5",
+   "xyz": [
+    0,
+    0,
+    0.195
+   ]
+  }
+ ],
+ "parts_note": "뷰어 표시용 조합 도형(원점 = 병 바닥 중심): 바닥 → 아래 볼록부(지름 7cm, z 0.01~0.11) → 허리(지름 4cm) → 위 볼록부(지름 5.6cm) → 목 → 뚜껑, 높이 21cm. size 는 외접 원기둥(반지름 0.035·높이 0.21) — 받침·쥐기 판정용"
+}

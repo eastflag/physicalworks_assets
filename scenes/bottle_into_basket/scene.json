@@ -1,0 +1,87 @@
+{
+ "label": "물병을 바스켓에 넣기 (put the bottle into the basket)",
+ "robots": [
+  "vega"
+ ],
+ "instruction": "put the water bottle into the basket",
+ "note": "검정 테이블 윗면 0.71(R-DEX-011 줄자 실측, base z ≈ 바닥). 물병 = 로봇 오른쪽(오른손 옆 쥐기), 바스켓 = 가운데 앞 — 카메라 영상으로 자리를 맞추려면 👁 인식 → 장면에 놓기. random 범위는 🎲 물체 다시 놓기가 쓰고, 오른손 쥐기·넣기 도달을 base_pose 에서 격자로 확인한 범위.",
+ "objects": [
+  {
+   "id": "table",
+   "label": "검정 테이블",
+   "shape": "box",
+   "size": [
+    0.61,
+    1.22,
+    0.02
+   ],
+   "legs": 0.69,
+   "pose": {
+    "xyz": [
+     0.78,
+     0.0,
+     0.69
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "color": "#2b2b2b",
+   "fixed": true
+  },
+  {
+   "id": "bottle",
+   "object": "gourd_bottle",
+   "pose": {
+    "xyz": [
+     0.62,
+     -0.18,
+     0.71
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "random": {
+    "x": [
+     0.58,
+     0.68
+    ],
+    "y": [
+     -0.24,
+     -0.12
+    ]
+   }
+  },
+  {
+   "id": "basket",
+   "object": "basket",
+   "pose": {
+    "xyz": [
+     0.64,
+     0.02,
+     0.71
+    ],
+    "rpy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "random": {
+    "x": [
+     0.6,
+     0.7
+    ],
+    "y": [
+     -0.02,
+     0.06
+    ]
+   }
+  }
+ ]
+}
