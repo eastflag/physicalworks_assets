@@ -1542,7 +1542,54 @@
     <parent link="R_arm_l7"/>
     <child link="R_arm_l8"/>
   </joint>
-  <!-- 랩 내부 어댑터(Vega 플랜지 ↔ XHand, 모델 없음) 두께 22mm = L/R_arm_l8 +z(손가락 쪽). 실물과 다르면 이 z 값을 조정 -->
+  <!-- 랩 내부 어댑터(Vega 플랜지 ↔ XHand) 지름 8cm·두께 22mm = L/R_arm_l8 +z(손가락 쪽). 두께는 아래 hand_mount z 와 L/R_hand_adapter 의 원통 origin·meshes/hand_adapter.obj 를 같이 조정.
+       손목 카메라 모듈 4.5cm 정육면체: 손바닥(L/R_ee +x)에서 새끼손가락 쪽 45°, 어댑터 바깥면(반지름 4cm)에 붙음 — 길이 4.5cm 중 2.2cm 는 어댑터 옆, 2.3cm 는 플랜지 쪽 위에 뜸(간섭 없음) -->
+  <link name="L_hand_adapter">
+    <visual name="adapter">
+      <origin xyz="0 0 0.011" rpy="0 0 0"/>
+      <geometry><mesh filename="vega_1p_xhand/meshes/hand_adapter.obj"/></geometry>
+    </visual>
+    <visual name="wrist_cam">
+      <origin xyz="0.044194 -0.044194 -0.0005" rpy="0 0 -0.785398"/>
+      <geometry><mesh filename="vega_1p_xhand/meshes/wrist_cam_module.obj"/></geometry>
+    </visual>
+    <collision name="adapter">
+      <origin xyz="0 0 0.011" rpy="0 0 0"/>
+      <geometry><mesh filename="vega_1p_xhand/meshes/hand_adapter.obj"/></geometry>
+    </collision>
+    <collision name="wrist_cam">
+      <origin xyz="0.044194 -0.044194 -0.0005" rpy="0 0 -0.785398"/>
+      <geometry><mesh filename="vega_1p_xhand/meshes/wrist_cam_module.obj"/></geometry>
+    </collision>
+  </link>
+  <joint name="L_hand_adapter_mount" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <parent link="L_arm_l8"/>
+    <child link="L_hand_adapter"/>
+  </joint>
+  <link name="R_hand_adapter">
+    <visual name="adapter">
+      <origin xyz="0 0 0.011" rpy="0 0 0"/>
+      <geometry><mesh filename="vega_1p_xhand/meshes/hand_adapter.obj"/></geometry>
+    </visual>
+    <visual name="wrist_cam">
+      <origin xyz="0.044194 0.044194 -0.0005" rpy="0 0 0.785398"/>
+      <geometry><mesh filename="vega_1p_xhand/meshes/wrist_cam_module.obj"/></geometry>
+    </visual>
+    <collision name="adapter">
+      <origin xyz="0 0 0.011" rpy="0 0 0"/>
+      <geometry><mesh filename="vega_1p_xhand/meshes/hand_adapter.obj"/></geometry>
+    </collision>
+    <collision name="wrist_cam">
+      <origin xyz="0.044194 0.044194 -0.0005" rpy="0 0 0.785398"/>
+      <geometry><mesh filename="vega_1p_xhand/meshes/wrist_cam_module.obj"/></geometry>
+    </collision>
+  </link>
+  <joint name="R_hand_adapter_mount" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <parent link="R_arm_l8"/>
+    <child link="R_hand_adapter"/>
+  </joint>
   <joint name="L_hand_mount" type="fixed">
     <origin xyz="0 0 0.022" rpy="3.14159265 -0.00000629 3.14159265"/>
     <parent link="L_arm_l8"/>
