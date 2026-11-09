@@ -687,11 +687,18 @@
       <mass value="0.52994436"/>
       <inertia ixx="0.000419" ixy="-0.00000368" ixz="0.00001416" iyy="0.00061058" iyz="0.00000188" izz="0.00034416"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0.00000002 0 -0" rpy="0 -0.00000003 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0.00000002 0 -0" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0.00000002 0 -0.065" rpy="0 -0.00000003 0"/>
@@ -718,11 +725,18 @@
       <mass value="0.52999347"/>
       <inertia ixx="0.00041901" ixy="0.00000369" ixz="0.00001418" iyy="0.00061063" iyz="-0.00000189" izz="0.00034421"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0.00000002 -0 -0" rpy="0 -0.00000003 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_1.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_1_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0.00000002 -0 -0" rpy="0 -0.00000003 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_1_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0.00000002 -0 -0.065" rpy="0 -0.00000003 0"/>
@@ -749,10 +763,16 @@
       <mass value="0.06783584"/>
       <inertia ixx="0.00001246" ixy="0.00000001" ixz="0.00000002" iyy="0.00001162" iyz="-0.00000117" izz="0.00000411"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_2.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_2_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_2_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
   </link>
   <link name="left_hand_mid_link1">
@@ -761,11 +781,18 @@
       <mass value="0.0630023"/>
       <inertia ixx="0.00001275" ixy="-0.00000001" ixz="0.00000006" iyy="0.00001132" iyz="0.00000007" izz="0.00000397"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
@@ -780,11 +807,18 @@
       <mass value="0.0630023"/>
       <inertia ixx="0.00001275" ixy="-0.00000001" ixz="0.00000006" iyy="0.00001132" iyz="0.00000007" izz="0.00000397"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
@@ -799,11 +833,18 @@
       <mass value="0.0630023"/>
       <inertia ixx="0.00001275" ixy="-0.00000001" ixz="0.00000006" iyy="0.00001132" iyz="0.00000007" izz="0.00000397"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
@@ -818,11 +859,18 @@
       <mass value="0.00988789"/>
       <inertia ixx="0.00000036" ixy="0.00000001" ixz="0.00000002" iyy="0.00000023" iyz="0.00000001" izz="0.00000021"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 0" rpy="0 0 3.14159265"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_4.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_4_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 0" rpy="0 0 3.14159265"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_4_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
   </link>
   <link name="right_hand_index_bend_link">
@@ -831,10 +879,16 @@
       <mass value="0.06783584"/>
       <inertia ixx="0.00001246" ixy="0.00000001" ixz="-0.00000002" iyy="0.00001162" iyz="0.00000117" izz="0.00000411"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_5.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_5_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_5_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
   </link>
   <link name="right_hand_mid_link1">
@@ -843,10 +897,16 @@
       <mass value="0.0630023"/>
       <inertia ixx="0.00001275" ixy="-0.00000001" ixz="-0.00000006" iyy="0.00001132" iyz="-0.00000007" izz="0.00000397"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <geometry>
@@ -860,10 +920,16 @@
       <mass value="0.0630023"/>
       <inertia ixx="0.00001275" ixy="-0.00000001" ixz="-0.00000006" iyy="0.00001132" iyz="-0.00000007" izz="0.00000397"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <geometry>
@@ -877,10 +943,16 @@
       <mass value="0.0630023"/>
       <inertia ixx="0.00001275" ixy="-0.00000001" ixz="-0.00000006" iyy="0.00001132" iyz="-0.00000007" izz="0.00000397"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <geometry>
@@ -894,10 +966,16 @@
       <mass value="0.00988485"/>
       <inertia ixx="0.00000034" ixy="-0" ixz="0.00000002" iyy="0.00000022" iyz="-0" izz="0.00000021"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_7.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_7_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_7_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
   </link>
   <link name="left_hand_index_rota_link1">
@@ -906,11 +984,18 @@
       <mass value="0.0630023"/>
       <inertia ixx="0.00001275" ixy="-0.00000001" ixz="0.00000006" iyy="0.00001132" iyz="0.00000007" izz="0.00000397"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_3.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_3_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
@@ -925,11 +1010,18 @@
       <mass value="0.01797834"/>
       <inertia ixx="0.00000157" ixy="-0" ixz="0.00000002" iyy="0.00000141" iyz="0.00000001" izz="0.00000093"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 0.00000001" rpy="3.14159265 0 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0 0 0.04250001" rpy="3.14159265 0 0"/>
@@ -956,11 +1048,18 @@
       <mass value="0.01797834"/>
       <inertia ixx="0.00000157" ixy="-0" ixz="0.00000002" iyy="0.00000141" iyz="0.00000001" izz="0.00000093"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 -0.00000001" rpy="3.14159265 0 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 -0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0 0 0.04249999" rpy="3.14159265 0 0"/>
@@ -987,11 +1086,18 @@
       <mass value="0.01797834"/>
       <inertia ixx="0.00000157" ixy="-0" ixz="0.00000002" iyy="0.00000141" iyz="0.00000001" izz="0.00000093"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 0" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0 0 0.0425" rpy="3.14159265 0 0"/>
@@ -1018,11 +1124,18 @@
       <mass value="0.15315503"/>
       <inertia ixx="0.00002785" ixy="-0.00000061" ixz="0.0000004" iyy="0.00002825" iyz="0.00000014" izz="0.00003526"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 -0 0" rpy="0.00000049 -0.00000001 0.00000008"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_9.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_9_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 -0 0" rpy="0.00000049 -0.00000001 0.00000008"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_9_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <origin xyz="0 -0 0" rpy="0.00000049 -0.00000001 0.00000008"/>
@@ -1037,10 +1150,16 @@
       <mass value="0.0630023"/>
       <inertia ixx="0.00001275" ixy="-0.00000001" ixz="-0.00000006" iyy="0.00001132" iyz="-0.00000007" izz="0.00000397"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_6.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_6_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <geometry>
@@ -1054,10 +1173,16 @@
       <mass value="0.01797834"/>
       <inertia ixx="0.00000157" ixy="-0" ixz="-0.00000002" iyy="0.00000141" iyz="-0.00000001" izz="0.00000093"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0 0 -0.04250001" rpy="0 0 0"/>
@@ -1083,10 +1208,16 @@
       <mass value="0.01797834"/>
       <inertia ixx="0.00000157" ixy="-0" ixz="-0.00000002" iyy="0.00000141" iyz="-0.00000001" izz="0.00000093"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0 0 -0.04249999" rpy="0 0 0"/>
@@ -1112,10 +1243,16 @@
       <mass value="0.01797834"/>
       <inertia ixx="0.00000157" ixy="-0" ixz="-0.00000002" iyy="0.00000141" iyz="-0.00000001" izz="0.00000093"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0 0 -0.0425" rpy="0 0 0"/>
@@ -1141,11 +1278,18 @@
       <mass value="0.15322715"/>
       <inertia ixx="0.00002786" ixy="0.00000062" ixz="0.00000039" iyy="0.00002827" iyz="-0.00000015" izz="0.00003528"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 -0 -0" rpy="-0.00000013 -0 -0.00000002"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_11.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_11_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 -0 -0" rpy="-0.00000013 -0 -0.00000002"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_11_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <collision name="mesh_0">
       <origin xyz="0 -0 -0" rpy="-0.00000013 -0 -0.00000002"/>
@@ -1160,11 +1304,18 @@
       <mass value="0.01797834"/>
       <inertia ixx="0.00000157" ixy="-0" ixz="0.00000002" iyy="0.00000141" iyz="0.00000001" izz="0.00000093"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <origin xyz="0 0 0.00000001" rpy="3.14159265 0 0"/>
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_8.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <origin xyz="0 0 0.00000001" rpy="3.14159265 0 0"/>
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_8_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0 0 0.04250001" rpy="3.14159265 0 0"/>
@@ -1191,10 +1342,16 @@
       <mass value="0.03740057"/>
       <inertia ixx="0.00000393" ixy="0" ixz="-0.00000064" iyy="0.00000685" iyz="-0.00000001" izz="0.000008"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_12.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_12_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_12_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0.05040246 -0 -0" rpy="0 0 0"/>
@@ -1220,10 +1377,16 @@
       <mass value="0.01797834"/>
       <inertia ixx="0.00000157" ixy="-0" ixz="-0.00000002" iyy="0.00000141" iyz="-0.00000001" izz="0.00000093"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_10.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_10_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0 0 -0.04250001" rpy="0 0 0"/>
@@ -1249,10 +1412,16 @@
       <mass value="0.03740086"/>
       <inertia ixx="0.00000393" ixy="-0" ixz="-0.00000064" iyy="0.00000685" iyz="0.00000001" izz="0.000008"/>
     </inertial>
-    <visual name="mesh_0">
+    <visual name="mesh_0_shell">
       <geometry>
-        <mesh filename="vega_1p_xhand/meshes/mesh_0_13.obj"/>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_13_shell.obj"/>
       </geometry>
+    </visual>
+    <visual name="mesh_0_pad">
+      <geometry>
+        <mesh filename="vega_1p_xhand/meshes/mesh_0_13_pad.obj"/>
+      </geometry>
+    <material name="xhand_pad"><color rgba="0.1 0.1 0.1 1"/></material>
     </visual>
     <visual name="mesh_1">
       <origin xyz="0.05040246 0 0" rpy="0 0 0"/>
