@@ -8,7 +8,7 @@
 벌림 관절 링크(*_bend_link)·손 베이스는 손바닥 법선(손 베이스 왼 -y·오 +y). 면 방향은 OBJ 감김과 무관하게 |n·d| 로 본다.
 5×3×3 mm 작은 부품(mesh_1_*)은 나누지 않는다. <collision> 은 원본 메시 그대로.
 이미 나눈 URDF 에 다시 돌리면 먼저 원래 시각으로 되돌린 뒤 다시 나눈다 (기준을 바꿔 다시 실행해도 된다).
-  physicalworks_teleop/venv/bin/python make_pad_meshes.py [DOR_T=0.3] [THR=0.5]
+  physicalworks_edge/venv/bin/python make_pad_meshes.py [DOR_T=0.3] [THR=0.5]
 """
 import os
 import re
