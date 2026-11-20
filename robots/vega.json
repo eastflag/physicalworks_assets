@@ -12,7 +12,8 @@
   "dexmate_gripper": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_gripper.urdf",
   "hook": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_hook.urdf",
   "mitten": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_mitten.urdf",
-  "dexmate_f5d6": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_f5d6.urdf"
+  "dexmate_f5d6": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_f5d6.urdf",
+  "suction_robotiq": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_suction_2f85.urdf"
  },
  "parts": {
   "left": [
@@ -72,7 +73,11 @@
   "robotiq_adapter": "robots/lab/hands/robotiq_2f85_gripper_adapter"
  },
  "grasp_center": {
-  "xhand": [0.045, 0.0, 0.097]
+  "xhand": [
+   0.045,
+   0.0,
+   0.097
+  ]
  },
  "grasp_center_note": "EE 프레임(L_ee/R_ee) 기준 쥔 물체가 놓이는 점(m) — Task Studio 파지점 '수평·아래로' 맞춤의 회전 중심(물체가 손 안 그 자리에 남게). XHand = 텀블러 쥐기 단면 중심(손바닥 앞 4.5cm, 손 베이스에서 손가락 쪽 7.5cm + 어댑터 2.2cm, 2026-10-29 FK). 없는 EE 는 EE 원점",
  "ee_frames_by_urdf": {
@@ -87,5 +92,15 @@
   "hook": "pkg:physicalworks_assets:robots/dexmate/usd/vega_1p/vega_1p_hook.usd",
   "mitten": "pkg:physicalworks_assets:robots/dexmate/usd/vega_1p/vega_1p_mitten.usd",
   "xhand": "pkg:physicalworks_assets:robots/dexmate/usd/vega_1p/vega_1p_xhand.usd"
- }
+ },
+ "suction": {
+  "suction_robotiq": {
+   "side": "left",
+   "tip_frame": "L_cup_tip",
+   "tool_length": 0.2325,
+   "cup_radius": 0.027,
+   "cup_geom": "L_suction_cup_collision"
+  }
+ },
+ "suction_note": "흡착 도구가 달린 URDF 변형: side = 흡착 팔, tip_frame = 컵 끝 프레임, tool_length = EE 프레임(L_ee)에서 컵 끝까지(m), cup_radius = 컵 반지름(m), cup_geom = 컵 충돌 형상 이름(URDF <collision name>). Task Studio 가상 로봇의 석션 파트와 시뮬 물리가 읽는다."
 }
