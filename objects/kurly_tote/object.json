@@ -1,0 +1,19 @@
+{
+ "label": "컬리 토트박스",
+ "shape": "box",
+ "size": [0.536, 0.4, 0.252],
+ "inner_floor": 0.006,
+ "mass": 1.84,
+ "color": "#060e4d",
+ "mesh": "meshes/tote_visual.obj",
+ "mjcf": "tote.xml",
+ "parts": [
+  {"mesh": "meshes/tote_visual.obj", "color": "#060e4d"},
+  {"mesh": "meshes/wing_-1_visual.obj", "color": "#ff9c02", "xyz": [-0.262, 0, 0.246], "rpy": [-180, 45, 180]},
+  {"mesh": "meshes/wing_1_visual.obj", "color": "#ff9c02", "xyz": [0.262, 0, 0.246], "rpy": [180, -45, 180]}
+ ],
+ "grasps": [],
+ "vision_prompt": "blue tote box .",
+ "molmo_points": {"center": "the center of the blue tote box", "handle": "the handle hole of the tote box"},
+ "mesh_note": "2026-12-02 컬리 PoC 피드백(마켓컬리 토트박스 MJCF + OBJ, 미터·Z 위, 원점 = 바닥 중심). 보기용 = meshes/*.obj(고해상도), 물리용 = tote.xml(바닥·벽 볼록 조각 + 날개 2개 힌지, 날개 0 = 안쪽 접힘·225° = 기본(포개기)·270° = 바깥). 쌓기 간격: 날개 안쪽 276 mm, 날개 225° 포개기 58 mm(명목값, 시뮬에서 58 mm 확인). 질량·관성·마찰·힌지 저항은 초기 추정값. 손잡이 site: 왼쪽 [-0.226, 0, 0.19]·오른쪽 [0.226, 0, 0.19], 날개 집는 점 wing_*_grasp. 뷰어의 날개는 기본 225° 로 고정 표시(시뮬 날개 각은 화면에 안 나옴). 파지점(grasps)은 로봇 손 방향이 정해지면 추가 — 실물 집기는 실물로 확인 필요"
+}

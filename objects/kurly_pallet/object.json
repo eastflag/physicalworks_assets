@@ -1,0 +1,13 @@
+{
+ "label": "컬리 팔레트",
+ "shape": "box",
+ "size": [1.197, 0.997, 0.123],
+ "fixed": true,
+ "color": "#131618",
+ "mesh": "meshes/pallet_visual.obj",
+ "mjcf": "pallet.xml",
+ "grasps": [],
+ "vision_prompt": "black plastic pallet .",
+ "molmo_points": {"center": "the center of the pallet"},
+ "mesh_note": "2026-12-02 컬리 PoC 피드백(팔레트 MJCF + OBJ, 미터·Z 위, 원점 = 바닥 중심). 1197×997×123 mm. 보기용 = meshes/pallet_visual.obj, 물리용 = pallet.xml(윗판·러너 3개·발 9개 상자 조각). 고정물(fixed) — 윗면 0.123 에 토트가 앉는다"
+}
