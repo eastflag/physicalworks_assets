@@ -8,7 +8,7 @@ Source: https://github.com/dexmate-ai/dexmate-urdf (PyPI dexmate-urdf), via lab 
         https://glab.cloudrobot.link/future_robotics_lab_rcs_humanoid/dexmate-urdf branch cns, commit f907eb8.
 Location: robots/dexmate/ (python package `dexmate_urdf`, humanoid/, hands/{dexs_gripper,dexd_gripper,f5d6_hand}).
 Modifications: robots/paths.py and __init__.py data root (2 lines); content.py variant properties;
-               added combined end-effector URDFs under humanoid/vega_1p (xhand, koras, hook, mitten, robotiq_2f85, robotiq_2f85_gripper_adapter)
+               added combined end-effector URDFs under humanoid/vega_1p (xhand, koras, hook, hook_v1, hook_v2, mitten, robotiq_2f85, robotiq_2f85_gripper_adapter)
                and Isaac USDs under usd/vega_1p (converted from these and the meshes below).
 Commercial use: permitted under Apache-2.0 (keep notices, state changes — done here).
 
@@ -29,7 +29,7 @@ Isaac USD stages (robots/dexmate/usd/vega_1p/*.usd, SubUSDs, configuration)
 Converted by the lab (unitree_sim_isaaclab branch cns, commit 7a46689) from the models above; each USD inherits the license of the
 meshes it embeds (Dexmate Apache-2.0 for the base robot; Robotiq/XHand as unverified above). Lab-authored parts MIT.
 
-Lab-authored hands (robots/lab/hands: mitten, hook, robotiq_2f85_gripper_adapter)
+Lab-authored hands (robots/lab/hands: mitten, hook, hook_v1, hook_v2, robotiq_2f85_gripper_adapter)
 Copyright 2026 LG CNS PhysicalWorks team. MIT (LICENSE).
 
 LG CLOiD description (robots/lg/cloid)

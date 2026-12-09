@@ -53,6 +53,14 @@ class Vega1pModel(RobotModel):
         return URDFModel(self._type, self._name, "vega_1p_mitten")
 
     @property
+    def vega_1p_hook_v1(self) -> URDFModel:  # PhysicalWorks variant (lab print V10-5)
+        return URDFModel(self._type, self._name, "vega_1p_hook_v1")
+
+    @property
+    def vega_1p_hook_v2(self) -> URDFModel:  # PhysicalWorks variant (lab print V10-5)
+        return URDFModel(self._type, self._name, "vega_1p_hook_v2")
+
+    @property
     def vega_1p_robotiq_2f85(self) -> URDFModel:  # PhysicalWorks variant
         return URDFModel(self._type, self._name, "vega_1p_robotiq_2f85")
 

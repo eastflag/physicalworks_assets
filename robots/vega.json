@@ -13,7 +13,9 @@
   "hook": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_hook.urdf",
   "mitten": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_mitten.urdf",
   "dexmate_f5d6": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_f5d6.urdf",
-  "suction_robotiq": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_suction_2f85.urdf"
+  "suction_robotiq": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_suction_2f85.urdf",
+  "hook_v1": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_hook_v1.urdf",
+  "hook_v2": "pkg:dexmate_urdf:humanoid/vega_1p/vega_1p_hook_v2.urdf"
  },
  "parts": {
   "left": [
@@ -70,7 +72,9 @@
   "robotiq": "robots/robotiq/hands/robotiq_2f85_gripper/robotiq_2f85_gripper.urdf",
   "mitten": "robots/lab/hands/mitten",
   "hook": "robots/lab/hands/hook",
-  "robotiq_adapter": "robots/lab/hands/robotiq_2f85_gripper_adapter"
+  "robotiq_adapter": "robots/lab/hands/robotiq_2f85_gripper_adapter",
+  "hook_v1": "robots/lab/hands/hook_v1",
+  "hook_v2": "robots/lab/hands/hook_v2"
  },
  "grasp_center": {
   "xhand": [
@@ -84,6 +88,14 @@
   "koras": {
    "left": "L_koras_tip",
    "right": "R_koras_tip"
+  },
+  "hook_v1": {
+   "left": "L_hook_v1_tip",
+   "right": "R_hook_v1_tip"
+  },
+  "hook_v2": {
+   "left": "L_hook_v2_tip",
+   "right": "R_hook_v2_tip"
   }
  },
  "usd": {
