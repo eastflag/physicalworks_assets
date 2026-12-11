@@ -65,14 +65,12 @@
   <disable_collisions link1="L_arm_l6" link2="L_arm_l7" reason="Always"/>
   <disable_collisions link1="L_arm_l6" link2="L_arm_l8" reason="Default"/>
   <disable_collisions link1="L_arm_l8" link2="L_ee" reason="Always"/>
-  <disable_collisions link1="L_arm_l8" link2="L_robotiq_2f85_gripper_adapter_l" reason="Always"/>
   <disable_collisions link1="L_left_inner_finger" link2="L_left_outer_finger" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_finger" link2="L_left_outer_knuckle" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_finger" link2="L_right_inner_finger" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_finger" link2="L_right_inner_knuckle" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_finger" link2="L_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_finger" link2="L_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="L_left_inner_finger" link2="L_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_finger" link2="L_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_finger" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_knuckle" link2="L_left_outer_finger" reason="Gripper"/>
@@ -81,36 +79,28 @@
   <disable_collisions link1="L_left_inner_knuckle" link2="L_right_inner_knuckle" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_knuckle" link2="L_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_knuckle" link2="L_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="L_left_inner_knuckle" link2="L_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="L_left_inner_knuckle" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_finger" link2="L_right_inner_finger" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_finger" link2="L_right_inner_knuckle" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_finger" link2="L_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_finger" link2="L_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="L_left_outer_finger" link2="L_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_finger" link2="L_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_finger" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_knuckle" link2="L_right_inner_finger" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_knuckle" link2="L_right_inner_knuckle" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_knuckle" link2="L_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_knuckle" link2="L_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="L_left_outer_knuckle" link2="L_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="L_left_outer_knuckle" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="L_right_inner_finger" link2="L_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="L_right_inner_finger" link2="L_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="L_right_inner_finger" link2="L_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="L_right_inner_finger" link2="L_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="L_right_inner_finger" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="L_right_inner_knuckle" link2="L_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="L_right_inner_knuckle" link2="L_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="L_right_inner_knuckle" link2="L_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="L_right_inner_knuckle" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
-  <disable_collisions link1="L_right_outer_finger" link2="L_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="L_right_outer_finger" link2="L_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="L_right_outer_finger" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
-  <disable_collisions link1="L_right_outer_knuckle" link2="L_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="L_right_outer_knuckle" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
-  <disable_collisions link1="L_robotiq_2f85_gripper_adapter_l" link2="L_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="L_robotiq_2f85_gripper_base_link" link2="L_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="L_wheel_l2" link2="R_arm_l1" reason="Never"/>
   <disable_collisions link1="L_wheel_l2" link2="R_arm_l2" reason="Never"/>
@@ -155,14 +145,12 @@
   <disable_collisions link1="R_arm_l6" link2="R_arm_l7" reason="Always"/>
   <disable_collisions link1="R_arm_l6" link2="R_arm_l8" reason="Default"/>
   <disable_collisions link1="R_arm_l8" link2="R_ee" reason="Always"/>
-  <disable_collisions link1="R_arm_l8" link2="R_robotiq_2f85_gripper_adapter_l" reason="Always"/>
   <disable_collisions link1="R_left_inner_finger" link2="R_left_outer_finger" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_finger" link2="R_left_outer_knuckle" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_finger" link2="R_right_inner_finger" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_finger" link2="R_right_inner_knuckle" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_finger" link2="R_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_finger" link2="R_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="R_left_inner_finger" link2="R_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_finger" link2="R_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_finger" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_knuckle" link2="R_left_outer_finger" reason="Gripper"/>
@@ -171,36 +159,28 @@
   <disable_collisions link1="R_left_inner_knuckle" link2="R_right_inner_knuckle" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_knuckle" link2="R_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_knuckle" link2="R_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="R_left_inner_knuckle" link2="R_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="R_left_inner_knuckle" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_finger" link2="R_right_inner_finger" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_finger" link2="R_right_inner_knuckle" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_finger" link2="R_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_finger" link2="R_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="R_left_outer_finger" link2="R_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_finger" link2="R_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_finger" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_knuckle" link2="R_right_inner_finger" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_knuckle" link2="R_right_inner_knuckle" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_knuckle" link2="R_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_knuckle" link2="R_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="R_left_outer_knuckle" link2="R_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="R_left_outer_knuckle" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="R_right_inner_finger" link2="R_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="R_right_inner_finger" link2="R_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="R_right_inner_finger" link2="R_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="R_right_inner_finger" link2="R_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="R_right_inner_finger" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="R_right_inner_knuckle" link2="R_right_outer_finger" reason="Gripper"/>
   <disable_collisions link1="R_right_inner_knuckle" link2="R_right_outer_knuckle" reason="Gripper"/>
-  <disable_collisions link1="R_right_inner_knuckle" link2="R_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="R_right_inner_knuckle" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
-  <disable_collisions link1="R_right_outer_finger" link2="R_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="R_right_outer_finger" link2="R_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="R_right_outer_finger" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
-  <disable_collisions link1="R_right_outer_knuckle" link2="R_robotiq_2f85_gripper_adapter_l" reason="Gripper"/>
   <disable_collisions link1="R_right_outer_knuckle" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
-  <disable_collisions link1="R_robotiq_2f85_gripper_adapter_l" link2="R_robotiq_2f85_gripper_base_link" reason="Gripper"/>
   <disable_collisions link1="R_robotiq_2f85_gripper_base_link" link2="R_robotiq_2f85_gripper_mount_l" reason="Gripper"/>
   <disable_collisions link1="R_wheel_l2" link2="base" reason="Default"/>
   <disable_collisions link1="R_wheel_l2" link2="head_l1" reason="Never"/>
