@@ -1211,7 +1211,7 @@
     <mimic joint="R_finger_joint" multiplier="-1" offset="0" />
   </joint>
   <joint name="R_gripper_attach_j" type="fixed">
-    <origin xyz="0 0 0.008" rpy="0 0 -1.5707963" />
+    <origin xyz="0 0 0.005" rpy="0 0 -1.5707963" />
     <parent link="R_arm_l8" />
     <child link="R_robotiq_2f85_gripper_base_link" />
   </joint>
