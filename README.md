@@ -12,6 +12,8 @@ physicalworks_assets/            ← 저장소 루트 = 파이썬 패키지 (__i
   robots/robotiq/hands/          Robotiq 2F-85 (단독 URDF·메시·USD)
   robots/lab/hands/              우리가 만든 것: mitten · hook · Robotiq 마운트 어댑터
   robots/lg/cloid/               LG CLOiD 몸체 URDF·메시 (cloid_description 사본, package:// → 상대경로)
+  robots/unitree/g1/             Unitree G1 29 DOF: g1_29dof(원본)·g1_29dof_eg2(양손 EG2-4C2 외형)·g1_kin/g1_eg(Edge IK·충돌 상자)·충돌 쌍
+  robots/inspire/hands/eg2_4c2/  Inspire EG2-4C2 그리퍼 메시 (CAD STL)
   objects/<id>/object.json       물체: 형상·파지점·비전 프롬프트 (+ mesh)
   scenes/<name>/scene.json       씬: 물체 배치 + 테이블 등 고정물
   isaac/<robot>/                 Isaac Sim/Lab USD 스테이지

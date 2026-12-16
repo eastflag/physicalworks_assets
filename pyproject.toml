@@ -15,5 +15,5 @@ package-dir = {"physicalworks_assets" = ".", "dexmate_urdf" = "robots/dexmate"}
 packages = ["physicalworks_assets", "dexmate_urdf", "dexmate_urdf.robots"]
 
 [tool.setuptools.package-data]
-physicalworks_assets = ["robots/*.json", "robots/dexmate/usd/**/*", "robots/robotera/**/*", "robots/robotiq/**/*", "robots/lab/**/*", "objects/**/*", "scenes/**/*", "isaac/**/*", "README.md"]
+physicalworks_assets = ["robots/*.json", "robots/dexmate/usd/**/*", "robots/robotera/**/*", "robots/robotiq/**/*", "robots/lab/**/*", "robots/unitree/**/*", "robots/inspire/**/*", "objects/**/*", "scenes/**/*", "isaac/**/*", "README.md"]
 dexmate_urdf = ["LICENSE", "humanoid/**/*", "hands/**/*"]
