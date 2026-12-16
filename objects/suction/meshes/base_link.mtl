@@ -1,0 +1,11 @@
+newmtl MAT_base_link
+Ka 0 0 0
+Kd 1 1 1
+Ks 0.5 0.5 0.5
+Ns 100
+d 1
+illum 2
+map_Kd textures/base_link_base.png
+map_Bump textures/base_link_normal.png
+map_Pr textures/base_link_rough.png
+map_Pm textures/base_link_metal.png

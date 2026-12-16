@@ -1,0 +1,17 @@
+{
+ "label": "suction cup",
+ "shape": "box",
+ "color": "#c8c8c8",
+ "grasps": [],
+ "vision_prompt": "suction .",
+ "size": [
+  0.0958,
+  0.063,
+  0.271
+ ],
+ "mass": 0.6455,
+ "mesh": "meshes/base_link.obj",
+ "urdf": "suction.urdf",
+ "gen3d": "19d2963",
+ "mesh_note": "gen-3d-assets 19d2963 p2m export (meters, Z up). Mesh bounds x -0.0315..0.0643, y -0.0315..0.0315, z 0.0000..0.2710; placement assumes the origin is the bottom center. Mass = mesh volume x assumed density (estimate)."
+}
